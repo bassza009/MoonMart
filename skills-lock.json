@@ -1,0 +1,680 @@
+{
+  "version": 1,
+  "skills": {
+    "accessibility": {
+      "source": "plugin:monumentalsystems/design-ux",
+      "digest": "sha256:862282fb9cf000150a83bbe68396593242a164bf3d7dc0e7bd5786e90d9b40e3",
+      "agents": [
+        "antigravity-cli",
+        "codex"
+      ],
+      "mode": {
+        "antigravity-cli": "canonical",
+        "codex": "canonical"
+      }
+    },
+    "add-multiplayer": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:1fed6392c14d107b2c8551a6e9a066c62f71332c9683cc52b21733ccc97ac742",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "animation": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:7c572af460fd6e40994f6c22add62909d30989ec316e660d84b3db46e0324759",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "asset-optimization": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:d489dc39b8612678a174d791ef98eade122dd2a3bd093d74aa28c3c397fdd324",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "blender": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:9909c181b584f4c69995f782fe1821c6647d090167a12ffbc43c6814de00ffae",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "brainstorming": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:6d7e5b9dba2917a52a5d8ac5b93053d4d076640c386e888b19307f81e0a2489d",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "design-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:8533c62cbdb1ff5925884c2a3b45bdd1aac4ba15cdf5a6b066aadd4d81c9c017",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "design-systems": {
+      "source": "plugin:monumentalsystems/design-ux",
+      "digest": "sha256:98fd53e73ca68bc6d13d6180129a8750b017e57e055b257b9122dd84ea0e49d8",
+      "agents": [
+        "antigravity-cli",
+        "codex"
+      ],
+      "mode": {
+        "antigravity-cli": "canonical",
+        "codex": "canonical"
+      }
+    },
+    "dispatching-parallel-agents": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:24a42d97caabfc7c9f894f40879d82d48ed3bf74776ef75c1cb7287ee879196d",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "executing-plans": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:17db53f4a003e295f4a9603c4002867480f1ebd758aaa3431ea7d4eeb6315a17",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "fetch-tweet": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:d524d7c78a5710a0ff9545ef4ae8234e2d7ff4b33d1c8066440eccbf23d6f75c",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "find-a-skill": {
+      "source": "registry:skillmd/find-a-skill",
+      "digest": "sha256:548b3a322076c15cfba34546015d574f3d054ffa0aa9ea90821222393fe53713",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "finishing-a-development-branch": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:957adf92df18964b709641e42414744e7ac363e15e21689119de5749e8bff8bc",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-3d-assets": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:0a36bc87a9a5753190a4425c6e3e34ac3e6c4e8e352894ea7c942ff5ac606841",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-architecture": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:68025e65d125f7267f9dbf65ff7ea26e9fe8e80702845009a84f8ec8f471761c",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-assets": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:b012a6db3bbadec599a810b0f621112dfda6eb0e5e58caae0ecd2d2def2bc050",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-audio": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:c41d68be2e6f5872dfb6f74f12ed292e15d1cc8510cf5ac1a9f96d510fff9063",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-deploy": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:b88e2bf5a48419e8d8ec93926920906813be270ccb5f300ad8887b5863467671",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-designer": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:d7585a79e51973d75ecb9e3de1cb3d5b1d0ddef72ea45282a71d963aca648f8a",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "game-qa": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:8c8213e07a9f3633fbe9617318400614676b09e7cab4fa4c0181ff0a4d3ae835",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "grill-me": {
+      "source": "registry:mattpocock/grill-me",
+      "commit_sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "digest": "sha256:14c292fe16c0aed833cbbabb0983515c8d665fb6061d9755b13dba870363323b",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "grilling": {
+      "source": "registry:mattpocock/grilling",
+      "commit_sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "digest": "sha256:61c73eafe5ff0d4c76e8511bef1bb67f688b942f8fb1998c04510c8c0b9bb2c9",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "improve-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:3ef1c1c4e575c855562baecc57cfe41c1302e3f4c6bfc3dae3577c11cd583cc5",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "make-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:721bfe47f913de14892eba5cbfa058ed05fbe0939aef954e0fd60fd100f07a2e",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "meshyai": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:a74c05c1d8a2cafb59592b1fed0b5806e55770a3e9171a229681f25fc8c6f491",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "modeling": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:c19d078f8d78e6d667b6e4bd0f65c15894f573f2b12ed3f6b2d73d4e24ee3793",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "monetize-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:326ba383ebfdb471b97fed5a1abf1d625eae14a80c91a60f6be1af4052a7c3ac",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "omniverse": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:a59f8484e62021984b100816b41ffd4491915d8796e167228f482dfe818dae2d",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "phaser": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:83376fd6953946e978df151c19a142a36847d81a50813380e22e7ef6b885b393",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "playdotfun": {
+      "source": "registry:playableintelligence/playdotfun",
+      "commit_sha": "fc167b774b557e3f4de8fbe496052df565b90d7e",
+      "digest": "sha256:21cfe3387183fc72f18063dab12155f4852cd94cc493e05fd85c1d3294a78ba2",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "promo-video": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:4077db66b5722531a53a316e9935ca56a2d0acd7761cda926e414474a007d286",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "qa-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:ed58168e83382197f2cb583fde104b164708841ddb4aed142707229ce27908d0",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "quick-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:a8fa5d7886ac0c2fd3090873f04db60d90b70c438dac74ae8084a997556b3ec5",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "receiving-code-review": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:766af3fcc3f6f3e69d81c88b2a3c9fb0554f77a6ea51d05c5de814310b3a7587",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "record-promo": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:5e3f04ec2aebdab20e35b8aeb56ed18a83bd2bc62000ab75cac69f2ef6ecb5d8",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "requesting-code-review": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:15bade4700137ca6b0ed367409ee0a9cba276e85fbbcf43a805667d0a343cb94",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "retrodiffusion": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:b3c92918a22db1767f30a4dce89f6ef1e150a0d3dcc873f8eac354aa06005c0c",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "review-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:5a5384a4f8656f5102339614290e7523b7be6f9b9088e89e06145ce2ede066f5",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "rigging": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:daf877b7ca7c3d98cf1a09ed5ea8c787eda0a9fb4db4d1ee5b0eb9d608fc6e58",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "scaffold-gateables": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:ed69357a242e243ead6291b880018d1593699ceb52493fc0e27ac9c5a6180420",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "subagent-driven-development": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:7e12465e165e934719e47d4c0b49e470540c62cec95328e8f625fed1f31f1c0d",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "systematic-debugging": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:121d9ba1f38afe01abf0344d6fd80509acb617f1f3947093bb9e028108f26092",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "test-driven-development": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:aaa66e9b818ade918941bcbe07464aab6ea264fe3c03efb54c534218c7dba9c4",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "texturing": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:8384599a5deb3ef77bb7dac4c6f355de6ab1dfcc0c7baab54c67c22649116ba8",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "threejs-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:8d952f4b20a6f1f690957f3ddd28f2fa189674ecfc0512b9f7d70bcc24d949c5",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "threejs-perf": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:202e9d7a0b7c05388a7abb4f727e45dda65657482940061c000c60d7006f5f34",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "use-template": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:d21f8dd7297b239899038ef9e35cd857ce24cc7212556aaf748308926ccc4945",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "user-research": {
+      "source": "plugin:monumentalsystems/design-ux",
+      "digest": "sha256:37063b0c4fc58615bfdb7749c2dae8801852fbf6f3f3b742aae8384477de2fc5",
+      "agents": [
+        "antigravity-cli",
+        "codex"
+      ],
+      "mode": {
+        "antigravity-cli": "canonical",
+        "codex": "canonical"
+      }
+    },
+    "using-git-worktrees": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:704a5fd77457168e116f88a3949c72d6ff9d18f9ab1e65029a628623ff21a96b",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "using-superpowers": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:98ad5a8cfa91b533e6427be0caf6d75a60f41936ee674e02b60a0fc6831cfc76",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "verification-before-completion": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:1a33d8b96cbf389e7081bf7d3ce1a1ef8db160881660ef00e322bd8f7a0731fb",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "viral-game": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:095d7c0b3e37b5a4fc5eba23815e3c4bcf940b21f4de7de1515e1e425deb5416",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "vroid": {
+      "source": "plugin:monumentalsystems/3d-design",
+      "digest": "sha256:e70e2714236db72d6790db017265dabdb0aa1c0e4de8d1076bc3b65c0c3cf966",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "worldlabs": {
+      "source": "plugin:playableintelligence/game-creator",
+      "digest": "sha256:704d59ecc44bf9fcde74b9f92366d9719d21502a45bc3bdaeb3184df010ecb90",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "writing-plans": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:15c37d2df60a17d54c2d0331ffebcdf6c91e569aac768d4b6d44398dba128299",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    },
+    "writing-skills": {
+      "source": "plugin:obra/superpowers",
+      "digest": "sha256:717dd57f6a6e94ce556d6e856f66f04313bbd7e7c20b7f2ac73555930d819076",
+      "agents": [
+        "codex",
+        "antigravity-cli"
+      ],
+      "mode": {
+        "codex": "canonical",
+        "antigravity-cli": "canonical"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "server": {
+    "ok": true,
+    "error": "nil",
+    "checks": [
+      "All fixtures off: Stockroom",
+      "All fixtures off: Aisles1To3",
+      "All fixtures off: CounterArea",
+      "All fixtures off: ManagerOffice",
+      "All fixtures off: MicrowaveCorner",
+      "All fixtures off: FreezerWall",
+      "All fixtures off: EmployeeRoom",
+      "All fixtures off: StaffRestroom",
+      "Eight independently switched zones",
+      "Microwave heats with power",
+      "Cashier blocked by server",
+      "MicrowaveDrinks blocked by server",
+      "Power clock paused during blackout",
+      "Cooking does not finish during blackout",
+      "Breaker restores power",
+      "Remaining cooking time resumes",
+      "Cooking completes after remaining powered time",
+      "Switch preserved after outage: Stockroom",
+      "Switch preserved after outage: Aisles1To3",
+      "Switch preserved after outage: CounterArea",
+      "Switch preserved after outage: ManagerOffice",
+      "Switch preserved after outage: MicrowaveCorner",
+      "Switch preserved after outage: FreezerWall",
+      "Switch preserved after outage: EmployeeRoom",
+      "Switch preserved after outage: StaffRestroom"
+    ]
+  },
+  "client": {
+    "ok": true,
+    "checks": [
+      "Client switches respected in Blue",
+      "Client switches respected in Red",
+      "Client switches respected in Normal",
+      "CCTV opens with power",
+      "Blackout exits live CCTV",
+      "CCTV cannot reopen without power",
+      "Dead spectator receives offline feed",
+      "Spectator feed returns with power",
+      "Client preserves switched-off zones after restoration",
+      "Tile impact plays: Walk",
+      "Tile impact cleans up: Walk",
+      "Tile impact plays: Sprint",
+      "Tile impact cleans up: Sprint",
+      "Tile impact plays: Crouch",
+      "Tile impact cleans up: Crouch"
+    ],
+    "phase": "Complete",
+    "errors": []
+  }
+}

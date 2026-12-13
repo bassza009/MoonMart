@@ -1,0 +1,3224 @@
+{
+  "date": "2026-11-26",
+  "studioId": "e7a0cbb7-47e0-427b-8870-6138a7de0b9b",
+  "placeId": 134301890504397,
+  "unitTests": {
+    "ok": true,
+    "run": 22,
+    "passed": 22,
+    "failed": 0,
+    "durationSeconds": 1.331,
+    "cases": [
+      "AssetValidator_Test",
+      "ConfigIntegrity_Test",
+      "EndingService_Test",
+      "OnlineRoomService_Test",
+      "PropToolGuard_Test",
+      "StorePower_Test",
+      "i18n_Test"
+    ]
+  },
+  "shiftHaunterSpecs": {
+    "placement": {
+      "ok": true
+    },
+    "rig": {
+      "ok": true
+    },
+    "strikes": {
+      "ok": true
+    }
+  },
+  "e2e": {
+    "ok": true,
+    "serverCheckCount": 610,
+    "clientCheckCount": 32,
+    "serverFailures": [],
+    "clientFailures": [],
+    "serverChecks": [
+      "Server boots into TitleMenu",
+      "Shift started cleanly (PreShift)",
+      "Player HumanoidRootPart is unanchored after shift start",
+      "Player WalkSpeed > 0 after shift start",
+      "RenderGameToText includes valid coords contract",
+      "No raw lingering Roblox Tools in workspace",
+      "UniformService equips staff uniform",
+      "Claimed starter equipment: Flashlight",
+      "Claimed starter equipment: AnomalyGlasses",
+      "2-slot cap rejects 3rd item with SlotsFull",
+      "Added StockCrate for restock",
+      "Store has ShelfRestock fixtures",
+      "Shelf restock succeeded: DutyProcessed",
+      "Restocked shelf at 100%",
+      "Claimed Mop for CleanSpill",
+      "SpawnSpill created DynamicSpill in DynamicStoreHazards",
+      "CleanSpill succeeded: DutyProcessed",
+      "ColdMeal issued: ColdMealGiven",
+      "Microwave began heating order: DutyProcessed",
+      "Microwave completed order to Ready",
+      "Collected HotMeal from microwave: MealCollected",
+      "Score & telemetry counters increment accurately",
+      "SalesFloor_WhiteTile uses CeramicTiles",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: JambEast",
+      "BuildingShell BasePart anchored: JambWest",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: JambNorth",
+      "BuildingShell BasePart anchored: HeaderLintel",
+      "BuildingShell BasePart anchored: JambSouth",
+      "BuildingShell BasePart anchored: ThresholdStrip",
+      "BuildingShell BasePart anchored: StaffDiv_SouthSeg",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StaffDiv_SouthSeg",
+      "BuildingShell BasePart anchored: FrontGlass_TopBeam",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_TopBeam",
+      "BuildingShell BasePart anchored: FrontMullion_-20",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_-20",
+      "BuildingShell BasePart anchored: FrontMullion_-10",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_-10",
+      "BuildingShell BasePart anchored: CrossWall_Toilet_ExitL",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CrossWall_Toilet_ExitL",
+      "BuildingShell BasePart anchored: CrossWall_Toilet_ExitHdr",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CrossWall_Toilet_ExitHdr",
+      "BuildingShell BasePart anchored: CrossWall_Toilet_ExitR",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CrossWall_Toilet_ExitR",
+      "BuildingShell BasePart anchored: CrossWall_Emp_Toilet",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CrossWall_Emp_Toilet",
+      "BuildingShell BasePart anchored: CrossWall_Mgr_Emp",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CrossWall_Mgr_Emp",
+      "BuildingShell BasePart anchored: Decor_GlassSafetyStripeS",
+      "BuildingShell BasePart anchored: RoomsWall_Seg1",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.RoomsWall_Seg1",
+      "BuildingShell BasePart anchored: RoomsWall_Seg2",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.RoomsWall_Seg2",
+      "BuildingShell BasePart anchored: RoomsWall_MgrHdr",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.RoomsWall_MgrHdr",
+      "BuildingShell BasePart anchored: FrontMullion_42",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_42",
+      "BuildingShell BasePart anchored: FrontMullion_50",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_50",
+      "BuildingShell BasePart anchored: FrontMullion_34",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_34",
+      "BuildingShell BasePart anchored: StaffDiv_NorthSeg",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StaffDiv_NorthSeg",
+      "BuildingShell BasePart anchored: FrontDoor_Header",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontDoor_Header",
+      "BuildingShell BasePart anchored: FrontGlass_TransomBar",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_TransomBar",
+      "BuildingShell BasePart anchored: FrontGlass_SillNorth",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_SillNorth",
+      "BuildingShell BasePart anchored: FrontGlass_PaneNorth",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_PaneNorth",
+      "BuildingShell BasePart anchored: Wall_East_Stockroom",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_East_Stockroom",
+      "BuildingShell BasePart anchored: Decor_RestroomWetTile",
+      "BuildingShell BasePart anchored: SalesFloor_WhiteTile",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.SalesFloor_WhiteTile",
+      "BuildingShell BasePart anchored: Wall_North",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_North",
+      "BuildingShell BasePart anchored: Wall_South",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_South",
+      "BuildingShell BasePart anchored: Wall_West_NorthSeg",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_West_NorthSeg",
+      "BuildingShell BasePart anchored: Wall_West_DoorHeader",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_West_DoorHeader",
+      "BuildingShell BasePart anchored: FrontGlass_TransomBarSouth",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_TransomBarSouth",
+      "BuildingShell BasePart anchored: FrontMullion_0",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_0",
+      "BuildingShell BasePart anchored: StaffDiv_MidSeg",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StaffDiv_MidSeg",
+      "BuildingShell BasePart anchored: Wall_West_SouthSeg",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Wall_West_SouthSeg",
+      "BuildingShell BasePart anchored: CorridorFloorMat",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CorridorFloorMat",
+      "BuildingShell BasePart anchored: StaffDiv_StockDoorHdr",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StaffDiv_StockDoorHdr",
+      "BuildingShell BasePart anchored: StaffDiv_MainDoorHdr",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StaffDiv_MainDoorHdr",
+      "BuildingShell BasePart anchored: Decor_GlassSafetyStripeN",
+      "BuildingShell BasePart anchored: Stockroom_SouthWall",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.Stockroom_SouthWall",
+      "BuildingShell BasePart anchored: RoomsWall_EmpHdr",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.RoomsWall_EmpHdr",
+      "BuildingShell BasePart anchored: CleaningCornerFloorMat",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.CleaningCornerFloorMat",
+      "BuildingShell BasePart anchored: Decor_ManagerRug",
+      "BuildingShell BasePart anchored: ManagerOfficeFloorMat",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.ManagerOfficeFloorMat",
+      "BuildingShell BasePart anchored: EmployeeRoomFloorMat",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.EmployeeRoomFloorMat",
+      "BuildingShell BasePart anchored: FrontMullion_10",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_10",
+      "BuildingShell BasePart anchored: StockroomFloorMat",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.StockroomFloorMat",
+      "BuildingShell BasePart anchored: FrontMullion_26",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_26",
+      "BuildingShell BasePart anchored: FrontMullion_20",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontMullion_20",
+      "BuildingShell BasePart anchored: FrontGlass_PaneSouth",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_PaneSouth",
+      "BuildingShell BasePart anchored: FrontGlass_SillSouth",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.FrontGlass_SillSouth",
+      "BuildingShell BasePart anchored: RoomsWall_Seg3",
+      "BuildingShell structural part CanCollide: Workspace.MoonMartGreybox.BuildingShell.RoomsWall_Seg3",
+      "BuildingShell contains expected walls & floors (77)",
+      "Toggled zone switch off: CounterArea (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for CounterArea",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegWest",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegWest",
+      "StoreLight ZoneLightsOn=false for CounterArea",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby",
+      "StoreLight ZoneLightsOn=false for CounterArea",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter",
+      "StoreLight ZoneLightsOn=false for CounterArea",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegEast",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegEast",
+      "StoreLight ZoneLightsOn=false for CounterArea",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegCenter",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.CashierCounter_Station.CounterBodyV2.MainCoveLED_Front_SegCenter",
+      "Zone has StoreLight fixtures: CounterArea",
+      "Toggled zone switch off: EmployeeRoom (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for EmployeeRoom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N",
+      "StoreLight ZoneLightsOn=false for EmployeeRoom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee",
+      "StoreLight ZoneLightsOn=false for EmployeeRoom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor",
+      "Zone has StoreLight fixtures: EmployeeRoom",
+      "Toggled zone switch off: Aisles1To3 (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_2.UnderBarLED",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_2.UnderBarLED",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_1.UnderBarLED",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_1.UnderBarLED",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_3.UnderBarLED",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.WindowSeat_3.UnderBarLED",
+      "StoreLight ZoneLightsOn=false for Aisles1To3",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1",
+      "Zone has StoreLight fixtures: Aisles1To3",
+      "Toggled zone switch off: Stockroom (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for Stockroom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W",
+      "StoreLight ZoneLightsOn=false for Stockroom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E",
+      "Zone has StoreLight fixtures: Stockroom",
+      "Toggled zone switch off: ManagerOffice (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for ManagerOffice",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager",
+      "StoreLight ZoneLightsOn=false for ManagerOffice",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.ManagerDesk.LampGlow.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.ManagerDesk.LampGlow.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.ManagerDesk.LampGlow",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.ManagerDesk.LampGlow",
+      "Zone has StoreLight fixtures: ManagerOffice",
+      "Toggled zone switch off: MicrowaveCorner (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for MicrowaveCorner",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave",
+      "StoreLight ZoneLightsOn=false for MicrowaveCorner",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui.CafeTitle",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui.CafeTitle",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox",
+      "Zone has StoreLight fixtures: MicrowaveCorner",
+      "Toggled zone switch off: FreezerWall (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "StoreLight ZoneLightsOn=false for FreezerWall",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube",
+      "Zone has StoreLight fixtures: FreezerWall",
+      "Toggled zone switch off: StaffRestroom (DutyProcessed)",
+      "StoreLight ZoneLightsOn=false for StaffRestroom",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody.SurfaceAppearance",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody.SurfaceAppearance",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.PointLight",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.PointLight",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenTube",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenTube",
+      "No patchy Light left Enabled in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom",
+      "No patchy Neon tube left lit in Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom",
+      "Zone has StoreLight fixtures: StaffRestroom",
+      "Exactly 8 LightSwitch zones verified",
+      "Restored zone switch ON before blackout test: Aisles1To3",
+      "Restored zone switch ON before blackout test: Stockroom",
+      "Restored zone switch ON before blackout test: ManagerOffice",
+      "Restored zone switch ON before blackout test: MicrowaveCorner",
+      "Restored zone switch ON before blackout test: FreezerWall",
+      "Restored zone switch ON before blackout test: StaffRestroom",
+      "ColdMeal #2 issued: ColdMealGiven",
+      "Microwave #2 started heating before outage: DutyProcessed",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Restroom.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_BackAlley.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_WindowSeats.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Manager.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Microwave.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_EntranceLobby.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles2.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_W.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Counter.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer_NE.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.LEDTube.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor_N.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Employee.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_2.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Stockroom_E.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.HeaderFace.ZoneSignGui.Frame.TextLabel",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Aisles1.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_3.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Freezer.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.ManagerDesk.LampGlow.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_Corridor.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_ExitVestibule.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_ExitVestibule.BattenTube",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_ExitVestibule.BattenBody",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.LightingAndCctv.Light_ExitVestibule.BattenBody.SurfaceAppearance",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.PointLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.FreezerUnit_1.LEDTube.FreezerInteriorLight",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui",
+      "Blackout disabled StoreLight Workspace.MoonMartGreybox.InteriorProps.HotFoodHutch_Upgrade.CanopyLightbox.CafeSignGui.CafeTitle",
+      "Cashier blocked with PowerOutage",
+      "MicrowaveDrinks blocked with PowerOutage",
+      "StorePower.Now stays frozen during blackout",
+      "Microwave cooking pauses during blackout",
+      "BreakerPanel restores store power: DutyProcessed",
+      "Breaker reset preserves switched-OFF zone: CounterArea",
+      "Breaker reset preserves switched-OFF zone: CounterArea",
+      "Breaker reset preserves switched-OFF zone: CounterArea",
+      "Breaker reset preserves switched-OFF zone: CounterArea",
+      "Breaker reset preserves switched-OFF zone: CounterArea",
+      "Breaker reset preserves switched-OFF zone: EmployeeRoom",
+      "Breaker reset preserves switched-OFF zone: EmployeeRoom",
+      "Breaker reset preserves switched-OFF zone: EmployeeRoom",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Aisles1To3",
+      "Breaker reset restores switched-ON zone: Stockroom",
+      "Breaker reset restores switched-ON zone: Stockroom",
+      "Breaker reset restores switched-ON zone: ManagerOffice",
+      "Breaker reset restores switched-ON zone: ManagerOffice",
+      "Breaker reset restores switched-ON zone: MicrowaveCorner",
+      "Breaker reset restores switched-ON zone: MicrowaveCorner",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: FreezerWall",
+      "Breaker reset restores switched-ON zone: StaffRestroom",
+      "Microwave finishes remaining cook after breaker restore",
+      "Restored switch ON: CounterArea",
+      "Restored switch ON: EmployeeRoom",
+      "Found a Locker HideSpot",
+      "Player entered Locker HideSpot",
+      "Player exited HideSpot cleanly",
+      "Movement & unanchor restored after HideSpot exit",
+      "Unanimous Continue vote restarts into new shift cleanly",
+      "Zero lingering Tools after full QA pass"
+    ],
+    "clientChecks": [
+      "MuteToggleButton present and visible",
+      "MuteToggleButton meets 44x44 touch target",
+      "MenuAction StartShift accepted: ShiftStarted",
+      "Client respected ZoneLightsOn=false in LightMode Blue",
+      "Client respected ZoneLightsOn=false in LightMode Red",
+      "Client respected ZoneLightsOn=false in LightMode Normal",
+      "CCTV opens cleanly when power is ON",
+      "PowerOutage exits live CCTV and marks feed offline",
+      "Cannot reopen CCTV during PowerOutage",
+      "Client keeps switched-off zones off after breaker restore",
+      "HideView sets camera Scriptable inside locker",
+      "CameraType restored to Custom after HideSpot exit",
+      "Audio starts unmuted",
+      "ToggleMute enables mute",
+      "SoundGroup volume drops to 0 when muted",
+      "ToggleMute restores audio volume",
+      "Footstep plays for mode: Walk",
+      "Footstep sound cleans up cleanly: Walk",
+      "Footstep plays for mode: Sprint",
+      "Footstep sound cleans up cleanly: Sprint",
+      "Footstep plays for mode: Crouch",
+      "Footstep sound cleans up cleanly: Crouch",
+      "Ending overlay opens on EvaluateAndFinish",
+      "Excel ending buttons become visible cleanly",
+      "Continue/NextShift button has visible text rendered",
+      "Continue/NextShift button authored touch height >= 44px (39.5px @ 0.82x)",
+      "Continue/NextShift button stays fully on-screen inside viewport",
+      "Return Menu button has visible text rendered",
+      "Return Menu button authored touch height >= 44px (39.5px @ 0.82x)",
+      "Return Menu button stays fully on-screen inside viewport",
+      "RestartShift vote accepted: ShiftRestarted",
+      "End-of-shift overlay closes on Continue/RestartShift"
+    ],
+    "snapshots": {
+      "afterRestart": {
+        "stats": {
+          "OrdersMicrowaved": 0,
+          "CustomersServed": 0,
+          "ShelvesRestocked": 0,
+          "RevenueBaht": 0,
+          "RandomEventsHandled": 0,
+          "SpillsCleaned": 0,
+          "AnomaliesBagged": 0
+        },
+        "switchedOffZones": [],
+        "phase": "WaitingForPlayers",
+        "coords": "origin:world x:east y:up z:south",
+        "hour": 0,
+        "lingeringTools": 0,
+        "player": {
+          "wearingUniform": true,
+          "anchored": true,
+          "hiding": false,
+          "isAlive": true,
+          "name": "bssp0891696455",
+          "strikes": 0,
+          "muted": false,
+          "inCctv": false,
+          "walkSpeed": 16,
+          "pos": [
+            -30.5,
+            2.9,
+            4.8
+          ]
+        },
+        "powerOut": false,
+        "lightMode": "Normal"
+      },
+      "afterBoot": {
+        "stats": {
+          "OrdersMicrowaved": 0,
+          "CustomersServed": 0,
+          "ShelvesRestocked": 0,
+          "RevenueBaht": 0,
+          "RandomEventsHandled": 0,
+          "SpillsCleaned": 0,
+          "AnomaliesBagged": 0
+        },
+        "switchedOffZones": [],
+        "phase": "PreShift",
+        "coords": "origin:world x:east y:up z:south",
+        "hour": 0,
+        "lingeringTools": 0,
+        "player": {
+          "wearingUniform": false,
+          "anchored": false,
+          "hiding": false,
+          "isAlive": true,
+          "name": "bssp0891696455",
+          "strikes": 0,
+          "muted": false,
+          "inCctv": false,
+          "walkSpeed": 16,
+          "pos": [
+            -30.5,
+            2.8,
+            4.8
+          ]
+        },
+        "powerOut": false,
+        "lightMode": "Normal"
+      }
+    }
+  },
+  "cleanup": {
+    "qaServerPresent": false,
+    "qaClientPresent": false,
+    "qaChannelPresent": false,
+    "unitTestRunnerDisabled": true,
+    "workspaceTools": 0
+  },
+  "sceneAnalysis": {
+    "server": {
+      "totalInstances": 48922,
+      "scriptMemoryBytes": 2484431,
+      "unparentedInstances": {
+        "Children": [
+          {
+            "Children": [
+              {
+                "Name": "BindableEvent",
+                "Size": 1
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus",
+            "Size": 1
+          }
+        ],
+        "Name": "UnparentedInstances",
+        "Size": 1
+      }
+    },
+    "client": {
+      "scriptMemoryBytes": 3651544,
+      "audioMemoryBytes": 8264342,
+      "animationMemoryBytes": 139675,
+      "unparentedInstances": {
+        "Children": [
+          {
+            "Children": [
+              {
+                "Name": "Tween",
+                "Size": 3
+              }
+            ],
+            "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.AtmosphereAudioController",
+            "Size": 3
+          },
+          {
+            "Children": [
+              {
+                "Name": "NumberValue",
+                "Size": 1
+              },
+              {
+                "Name": "Tween",
+                "Size": 1
+              }
+            ],
+            "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.HideViewController",
+            "Size": 2
+          },
+          {
+            "Children": [
+              {
+                "Name": "RemoteEvent",
+                "Size": 1
+              }
+            ],
+            "Name": "Players.bssp0891696455.PlayerScripts._GameQAClient",
+            "Size": 1
+          },
+          {
+            "Children": [
+              {
+                "Name": "Frame",
+                "Size": 8
+              },
+              {
+                "Name": "ImageLabel",
+                "Size": 1
+              },
+              {
+                "Name": "ScreenGui",
+                "Size": 1
+              }
+            ],
+            "Name": "ReplicatedFirst.MoonMartLoadingScreen",
+            "Size": 10
+          },
+          {
+            "Children": [
+              {
+                "Name": "BindableEvent",
+                "Size": 1
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.CameraModule.MouseLockController",
+            "Size": 1
+          },
+          {
+            "Children": [
+              {
+                "Name": "BindableEvent",
+                "Size": 1
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.CommonUtils.CharacterUtil",
+            "Size": 1
+          },
+          {
+            "Children": [
+              {
+                "Name": "BindableEvent",
+                "Size": 2
+              },
+              {
+                "Name": "UserGameSettings",
+                "Size": 1
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.ControlModule",
+            "Size": 3
+          },
+          {
+            "Children": [
+              {
+                "Name": "BindableEvent",
+                "Size": 1
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+            "Size": 1
+          },
+          {
+            "Children": [
+              {
+                "Name": "Animation",
+                "Size": 1
+              },
+              {
+                "Name": "Part",
+                "Size": 3
+              }
+            ],
+            "Name": "StarterPlayer.PlayerModule.ControlModule.ClickToMoveDisplay",
+            "Size": 4
+          },
+          {
+            "Children": [
+              {
+                "Name": "AnimationTrack",
+                "Size": 1
+              }
+            ],
+            "Name": "Workspace.bssp0891696455.Animate",
+            "Size": 1
+          }
+        ],
+        "Name": "UnparentedInstances",
+        "Size": 27
+      },
+      "trianglesByViewExcludingShadowsNote": "Shadows pass is engine-driven; nonShadowTotal excludes Shadows pass.",
+      "trianglesByView": {
+        "StockroomCorridor": {
+          "rawTotal": {
+            "Drawcalls": 1330,
+            "Triangles": 1879089
+          },
+          "nonShadowTotal": {
+            "Triangles": 33662,
+            "Drawcalls": 77
+          },
+          "passes": {
+            "Opaque": {
+              "Drawcalls": 27,
+              "Triangles": 2286
+            },
+            "Transparent": {
+              "Drawcalls": 5,
+              "Triangles": 20
+            },
+            "UI": {
+              "Drawcalls": 44,
+              "Triangles": 30858
+            },
+            "Particles": {
+              "Drawcalls": 1,
+              "Triangles": 498
+            },
+            "Shadows": {
+              "Drawcalls": 1253,
+              "Triangles": 1845427
+            }
+          }
+        },
+        "Exterior": {
+          "rawTotal": {
+            "Drawcalls": 2131,
+            "Triangles": 2890686
+          },
+          "nonShadowTotal": {
+            "Triangles": 1084481,
+            "Drawcalls": 661
+          },
+          "passes": {
+            "Opaque": {
+              "Drawcalls": 446,
+              "Triangles": 1058385
+            },
+            "Transparent": {
+              "Drawcalls": 125,
+              "Triangles": 1422
+            },
+            "UI": {
+              "Drawcalls": 89,
+              "Triangles": 23252
+            },
+            "Particles": {
+              "Drawcalls": 1,
+              "Triangles": 1422
+            },
+            "Shadows": {
+              "Drawcalls": 1470,
+              "Triangles": 1806205
+            }
+          }
+        },
+        "CounterMicrowave": {
+          "rawTotal": {
+            "Drawcalls": 2378,
+            "Triangles": 2353001
+          },
+          "nonShadowTotal": {
+            "Triangles": 685859,
+            "Drawcalls": 997
+          },
+          "passes": {
+            "Opaque": {
+              "Drawcalls": 725,
+              "Triangles": 660099
+            },
+            "Transparent": {
+              "Drawcalls": 169,
+              "Triangles": 384
+            },
+            "UI": {
+              "Drawcalls": 102,
+              "Triangles": 24992
+            },
+            "Particles": {
+              "Drawcalls": 1,
+              "Triangles": 384
+            },
+            "Shadows": {
+              "Drawcalls": 1381,
+              "Triangles": 1667142
+            }
+          }
+        },
+        "SalesFloor": {
+          "rawTotal": {
+            "Drawcalls": 1978,
+            "Triangles": 2856819
+          },
+          "nonShadowTotal": {
+            "Triangles": 1028880,
+            "Drawcalls": 452
+          },
+          "passes": {
+            "Opaque": {
+              "Drawcalls": 355,
+              "Triangles": 1018758
+            },
+            "Transparent": {
+              "Drawcalls": 34,
+              "Triangles": 360
+            },
+            "UI": {
+              "Drawcalls": 62,
+              "Triangles": 9402
+            },
+            "Particles": {
+              "Drawcalls": 1,
+              "Triangles": 360
+            },
+            "Shadows": {
+              "Drawcalls": 1526,
+              "Triangles": 1827939
+            }
+          }
+        }
+      }
+    },
+    "rawServerScene": {
+      "audioMemory": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "AssetId": "rbxasset://sounds/action_falling.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.FreeFalling",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_footsteps_plastic.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Climbing",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_get_up.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.GettingUp",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_jump.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Jumping",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_jump_land.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Landing",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_swim.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Swimming",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/impact_water.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Splash",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxasset://sounds/uuhhh.mp3",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart.Died",
+                  "Size": 0
+                }
+              ],
+              "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.HumanoidRootPart",
+              "Size": 0
+            },
+            {
+              "AssetId": "rbxassetid://3821790187",
+              "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_PoliceOfficerNPC_96464871522149.Police Officer.Pistol.Handle.Fire",
+              "Size": 0
+            },
+            {
+              "Children": [
+                {
+                  "AssetId": "rbxassetid://137592229104819",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_Stalker_87693163494058.Stalker.M1.Handle.hit",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://142082170",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_Stalker_87693163494058.Stalker.M1.Handle.Block",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://260430117",
+                  "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_Stalker_87693163494058.Stalker.M1.Handle.Crit",
+                  "Size": 0
+                }
+              ],
+              "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_Stalker_87693163494058.Stalker.M1.Handle",
+              "Size": 0
+            },
+            {
+              "AssetId": "rbxassetid://122669453642437",
+              "Name": "ServerStorage.CharacterPipelineTest.Candidates.C_Stalker_87693163494058.Stalker.Scream.Handle.CoilSound",
+              "Size": 0
+            },
+            {
+              "Children": [
+                {
+                  "AssetId": "rbxassetid://106319783012941",
+                  "Name": "SoundService.MoonMartAudio.SfxFootstepSprint",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://132083969460951",
+                  "Name": "SoundService.MoonMartAudio.BgmLobby",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://135712042029119",
+                  "Name": "SoundService.MoonMartAudio.SfxFootstepWalk",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://138001651207846",
+                  "Name": "SoundService.MoonMartAudio.BgmShift",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://1839998022",
+                  "Name": "SoundService.MoonMartAudio.AmbHeartbeat",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://1844574598",
+                  "Name": "SoundService.MoonMartAudio.SfxCctvStatic",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9038876468",
+                  "Name": "SoundService.MoonMartAudio.SfxPowerOutage",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9042321568",
+                  "Name": "SoundService.MoonMartAudio.SfxHorrorStinger",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9112764573",
+                  "Name": "SoundService.MoonMartAudio.AmbNightCrickets",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9112823813",
+                  "Name": "SoundService.MoonMartAudio.AmbFluorescentHum",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9112889082",
+                  "Name": "SoundService.MoonMartAudio.AmbFreezerDrone",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9113579352",
+                  "Name": "SoundService.MoonMartAudio.SfxCrateSlide",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9113586681",
+                  "Name": "SoundService.MoonMartAudio.SfxStockroomVoice",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9113938822",
+                  "Name": "SoundService.MoonMartAudio.SfxMicrowaveBeep",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9114244977",
+                  "Name": "SoundService.MoonMartAudio.AmbHorrorTension",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9114834461",
+                  "Name": "SoundService.MoonMartAudio.SfxAmbientCreak",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9118768776",
+                  "Name": "SoundService.MoonMartAudio.SfxMopScrub",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9118777141",
+                  "Name": "SoundService.MoonMartAudio.SfxPosBeep",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9118835414",
+                  "Name": "SoundService.MoonMartAudio.SfxPageFlip",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9119520432",
+                  "Name": "SoundService.MoonMartAudio.SfxSprayWater",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9120258581",
+                  "Name": "SoundService.MoonMartAudio.SfxTrashRustle",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9120918199",
+                  "Name": "SoundService.MoonMartAudio.SfxBackdoorKnock",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9125492106",
+                  "Name": "SoundService.MoonMartAudio.SfxDoorChime",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9125609918",
+                  "Name": "SoundService.MoonMartAudio.SfxSwitchClick",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9125665936",
+                  "Name": "SoundService.MoonMartAudio.SfxDumpsterSlam",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9125767459",
+                  "Name": "SoundService.MoonMartAudio.SfxMicrowaveHum",
+                  "Size": 0
+                },
+                {
+                  "AssetId": "rbxassetid://9126147232",
+                  "Name": "SoundService.MoonMartAudio.SfxMetalGroan",
+                  "Size": 0
+                }
+              ],
+              "Name": "SoundService.MoonMartAudio",
+              "Size": 0
+            }
+          ],
+          "Name": "AudioMemory",
+          "Size": 0
+        }
+      },
+      "instanceComposition": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "Name": "Part",
+                  "Size": 12874
+                },
+                {
+                  "Name": "Model",
+                  "Size": 4620
+                },
+                {
+                  "Name": "MeshPart",
+                  "Size": 6014
+                },
+                {
+                  "Name": "UnionOperation",
+                  "Size": 2257
+                },
+                {
+                  "Name": "WedgePart",
+                  "Size": 49
+                },
+                {
+                  "Name": "Seat",
+                  "Size": 2
+                },
+                {
+                  "Name": "SpawnLocation",
+                  "Size": 8
+                },
+                {
+                  "Name": "Terrain",
+                  "Size": 1
+                },
+                {
+                  "Name": "Camera",
+                  "Size": 1
+                },
+                {
+                  "Name": "Status",
+                  "Size": 1
+                },
+                {
+                  "Name": "ProceduralModel",
+                  "Size": 7
+                },
+                {
+                  "Name": "Tool",
+                  "Size": 2
+                }
+              ],
+              "Name": "3D Objects",
+              "Size": 25836
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Attachment",
+                  "Size": 2847
+                },
+                {
+                  "Name": "RodConstraint",
+                  "Size": 695
+                },
+                {
+                  "Name": "RopeConstraint",
+                  "Size": 209
+                },
+                {
+                  "Name": "Weld",
+                  "Size": 346
+                },
+                {
+                  "Name": "WeldConstraint",
+                  "Size": 1819
+                },
+                {
+                  "Name": "ManualWeld",
+                  "Size": 104
+                },
+                {
+                  "Name": "HingeConstraint",
+                  "Size": 12
+                },
+                {
+                  "Name": "AnimationConstraint",
+                  "Size": 30
+                },
+                {
+                  "Name": "BallSocketConstraint",
+                  "Size": 28
+                },
+                {
+                  "Name": "NoCollisionConstraint",
+                  "Size": 38
+                },
+                {
+                  "Name": "RigidConstraint",
+                  "Size": 2
+                },
+                {
+                  "Name": "Motor6D",
+                  "Size": 646
+                },
+                {
+                  "Name": "Bone",
+                  "Size": 154
+                },
+                {
+                  "Name": "Snap",
+                  "Size": 1
+                },
+                {
+                  "Name": "TouchTransmitter",
+                  "Size": 4
+                },
+                {
+                  "Name": "AlignOrientation",
+                  "Size": 1
+                }
+              ],
+              "Name": "Physics",
+              "Size": 6936
+            },
+            {
+              "Children": [
+                {
+                  "Name": "SurfaceGui",
+                  "Size": 69
+                },
+                {
+                  "Name": "TextLabel",
+                  "Size": 115
+                },
+                {
+                  "Name": "UITextSizeConstraint",
+                  "Size": 5
+                },
+                {
+                  "Name": "ProximityPrompt",
+                  "Size": 106
+                },
+                {
+                  "Name": "ImageLabel",
+                  "Size": 11
+                },
+                {
+                  "Name": "UIPadding",
+                  "Size": 6
+                },
+                {
+                  "Name": "Frame",
+                  "Size": 36
+                },
+                {
+                  "Name": "UIListLayout",
+                  "Size": 1
+                },
+                {
+                  "Name": "UIGridLayout",
+                  "Size": 2
+                },
+                {
+                  "Name": "PlayerGui",
+                  "Size": 1
+                },
+                {
+                  "Name": "ScreenGui",
+                  "Size": 1
+                },
+                {
+                  "Name": "ChatWindowConfiguration",
+                  "Size": 1
+                },
+                {
+                  "Name": "ChatInputBarConfiguration",
+                  "Size": 1
+                },
+                {
+                  "Name": "BubbleChatConfiguration",
+                  "Size": 1
+                },
+                {
+                  "Name": "UIGradient",
+                  "Size": 1
+                },
+                {
+                  "Name": "UICorner",
+                  "Size": 1
+                },
+                {
+                  "Name": "ChannelTabsConfiguration",
+                  "Size": 1
+                },
+                {
+                  "Name": "TextChannel",
+                  "Size": 2
+                },
+                {
+                  "Name": "TextSource",
+                  "Size": 2
+                },
+                {
+                  "Name": "TextChatCommand",
+                  "Size": 9
+                }
+              ],
+              "Name": "UI",
+              "Size": 372
+            },
+            {
+              "Children": [
+                {
+                  "Name": "PointLight",
+                  "Size": 112
+                },
+                {
+                  "Name": "SurfaceLight",
+                  "Size": 8
+                },
+                {
+                  "Name": "SpotLight",
+                  "Size": 21
+                }
+              ],
+              "Name": "Lights",
+              "Size": 141
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Sky",
+                  "Size": 1
+                },
+                {
+                  "Name": "SunRaysEffect",
+                  "Size": 1
+                },
+                {
+                  "Name": "Atmosphere",
+                  "Size": 1
+                },
+                {
+                  "Name": "BloomEffect",
+                  "Size": 1
+                },
+                {
+                  "Name": "DepthOfFieldEffect",
+                  "Size": 1
+                }
+              ],
+              "Name": "PostProcessing",
+              "Size": 5
+            },
+            {
+              "Children": [
+                {
+                  "Name": "RemoteEvent",
+                  "Size": 33
+                },
+                {
+                  "Name": "Script",
+                  "Size": 8
+                },
+                {
+                  "Name": "LocalScript",
+                  "Size": 6
+                },
+                {
+                  "Name": "BindableFunction",
+                  "Size": 1
+                },
+                {
+                  "Name": "ModuleScript",
+                  "Size": 124
+                },
+                {
+                  "Name": "RemoteFunction",
+                  "Size": 5
+                }
+              ],
+              "Name": "Scripts",
+              "Size": 177
+            },
+            {
+              "Children": [
+                {
+                  "Name": "AudioEmitter",
+                  "Size": 1
+                },
+                {
+                  "Name": "Wire",
+                  "Size": 1
+                },
+                {
+                  "Name": "SoundGroup",
+                  "Size": 3
+                },
+                {
+                  "Name": "EqualizerSoundEffect",
+                  "Size": 3
+                },
+                {
+                  "Name": "ReverbSoundEffect",
+                  "Size": 2
+                },
+                {
+                  "Name": "CompressorSoundEffect",
+                  "Size": 1
+                },
+                {
+                  "Name": "DistortionSoundEffect",
+                  "Size": 1
+                },
+                {
+                  "Name": "Sound",
+                  "Size": 43
+                }
+              ],
+              "Name": "Audio",
+              "Size": 55
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Animator",
+                  "Size": 6
+                },
+                {
+                  "Name": "Animation",
+                  "Size": 36
+                },
+                {
+                  "Name": "AnimationController",
+                  "Size": 10
+                },
+                {
+                  "Name": "KeyframeSequence",
+                  "Size": 3
+                }
+              ],
+              "Name": "Animation",
+              "Size": 55
+            },
+            {
+              "Children": [
+                {
+                  "Name": "StringValue",
+                  "Size": 373
+                },
+                {
+                  "Name": "Vector3Value",
+                  "Size": 747
+                },
+                {
+                  "Name": "NumberValue",
+                  "Size": 54
+                },
+                {
+                  "Name": "BoolValue",
+                  "Size": 4
+                },
+                {
+                  "Name": "CFrameValue",
+                  "Size": 1827
+                },
+                {
+                  "Name": "ObjectValue",
+                  "Size": 3
+                }
+              ],
+              "Name": "Values",
+              "Size": 3008
+            },
+            {
+              "Children": [
+                {
+                  "Name": "WrapTarget",
+                  "Size": 30
+                },
+                {
+                  "Name": "Humanoid",
+                  "Size": 12
+                },
+                {
+                  "Name": "HumanoidDescription",
+                  "Size": 3
+                },
+                {
+                  "Name": "BodyPartDescription",
+                  "Size": 12
+                },
+                {
+                  "Name": "AccessoryDescription",
+                  "Size": 1
+                },
+                {
+                  "Name": "FaceControls",
+                  "Size": 2
+                },
+                {
+                  "Name": "BodyColors",
+                  "Size": 4
+                },
+                {
+                  "Name": "Shirt",
+                  "Size": 5
+                },
+                {
+                  "Name": "Pants",
+                  "Size": 5
+                },
+                {
+                  "Name": "Accessory",
+                  "Size": 4
+                },
+                {
+                  "Name": "Hat",
+                  "Size": 1
+                }
+              ],
+              "Name": "Character",
+              "Size": 79
+            },
+            {
+              "Children": [
+                {
+                  "Name": "SurfaceAppearance",
+                  "Size": 4416
+                },
+                {
+                  "Name": "Decal",
+                  "Size": 99
+                },
+                {
+                  "Name": "Texture",
+                  "Size": 1
+                },
+                {
+                  "Name": "MaterialVariant",
+                  "Size": 1
+                }
+              ],
+              "Name": "Textures",
+              "Size": 4517
+            },
+            {
+              "Children": [
+                {
+                  "Name": "SpecialMesh",
+                  "Size": 379
+                },
+                {
+                  "Name": "BlockMesh",
+                  "Size": 2
+                }
+              ],
+              "Name": "Meshes",
+              "Size": 381
+            },
+            {
+              "Children": [
+                {
+                  "Name": "ParticleEmitter",
+                  "Size": 305
+                },
+                {
+                  "Name": "Beam",
+                  "Size": 17
+                },
+                {
+                  "Name": "Fire",
+                  "Size": 6
+                }
+              ],
+              "Name": "Particles",
+              "Size": 328
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Folder",
+                  "Size": 151
+                },
+                {
+                  "Name": "Player",
+                  "Size": 1
+                },
+                {
+                  "Name": "GeneratedFolder",
+                  "Size": 7
+                },
+                {
+                  "Name": "Configuration",
+                  "Size": 2
+                }
+              ],
+              "Name": "Services & Storage",
+              "Size": 161
+            },
+            {
+              "Children": [
+                {
+                  "Name": "PackageLink",
+                  "Size": 62
+                },
+                {
+                  "Name": "StarterGear",
+                  "Size": 1
+                },
+                {
+                  "Name": "Backpack",
+                  "Size": 1
+                },
+                {
+                  "Name": "StarterPlayerScripts",
+                  "Size": 1
+                },
+                {
+                  "Name": "StarterCharacterScripts",
+                  "Size": 1
+                }
+              ],
+              "Name": "Misc",
+              "Size": 66
+            },
+            {
+              "Children": [
+                {
+                  "Name": "AudioDeviceInput",
+                  "Size": 1
+                },
+                {
+                  "Name": "InputContext",
+                  "Size": 4
+                },
+                {
+                  "Name": "InputAction",
+                  "Size": 30
+                },
+                {
+                  "Name": "InputBinding",
+                  "Size": 74
+                },
+                {
+                  "Name": "Keyframe",
+                  "Size": 216
+                },
+                {
+                  "Name": "Pose",
+                  "Size": 6480
+                }
+              ],
+              "Name": "Unclassified",
+              "Size": 6805
+            }
+          ],
+          "Name": "InstanceComposition",
+          "Size": 48922
+        }
+      },
+      "unparentedInstances": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "Name": "BindableEvent",
+                  "Size": 1
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus",
+              "Size": 1
+            }
+          ],
+          "Name": "UnparentedInstances",
+          "Size": 1
+        }
+      },
+      "scriptMemory": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.ShiftHaunterRig",
+                      "Size": 413610
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.ShiftHaunter",
+                      "Size": 150882
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n.th",
+                      "Size": 100546
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n.en",
+                      "Size": 63258
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.ProductsConfig",
+                      "Size": 41546
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.NpcsConfig",
+                      "Size": 35877
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.EventsConfig",
+                      "Size": 29128
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Constants",
+                      "Size": 23344
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.StoreNavigationGraph",
+                      "Size": 21817
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.EquipmentConfig",
+                      "Size": 20364
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.RulesConfig",
+                      "Size": 18263
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.AssetContract",
+                      "Size": 16308
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.ShopAndCodexConfig",
+                      "Size": 11040
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Network.Remotes",
+                      "Size": 10632
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.StoreDutiesConfig",
+                      "Size": 7504
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n",
+                      "Size": 5705
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Bootstrapper",
+                      "Size": 3754
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Types",
+                      "Size": 720
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 974298
+                }
+              ],
+              "Name": "ReplicatedStorage",
+              "Size": 974298
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.StoreDutyService",
+                      "Size": 531441
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.NpcDirectorService",
+                      "Size": 143810
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.InventoryService",
+                      "Size": 83478
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.DoorService",
+                      "Size": 45932
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.RuleEngineService",
+                      "Size": 44155
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.ShiftStateService",
+                      "Size": 39989
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.StrikeService",
+                      "Size": 32619
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.UniformService",
+                      "Size": 30243
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.EventDirectorService",
+                      "Size": 26681
+                    },
+                    {
+                      "Name": "ServerScriptService.SharedServer.ProfileStoreService",
+                      "Size": 24062
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.OnlineRoomService",
+                      "Size": 20492
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.EndingService",
+                      "Size": 14739
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.ShiftHaunterEncounter",
+                      "Size": 13015
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.ShiftHaunterPlacement",
+                      "Size": 11539
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.PropToolGuard",
+                      "Size": 8728
+                    },
+                    {
+                      "Name": "ServerScriptService.SharedServer.AssetValidator",
+                      "Size": 8052
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.TutorialService",
+                      "Size": 7572
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.StorePower",
+                      "Size": 5862
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer.Services.NightPacing",
+                      "Size": 4013
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 1096422
+                },
+                {
+                  "Children": [
+                    {
+                      "Name": "ServerScriptService._GameQAServer",
+                      "Size": 125977
+                    },
+                    {
+                      "Name": "ServerScriptService.ShiftServer",
+                      "Size": 30031
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 156008
+                }
+              ],
+              "Name": "ServerScriptService",
+              "Size": 1252430
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "ServerStorage.UnitTest.RenderGameToText",
+                      "Size": 7087
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 7087
+                }
+              ],
+              "Name": "ServerStorage",
+              "Size": 7087
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.EventBus",
+                      "Size": 3362
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils",
+                      "Size": 2316
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.FlagUtil",
+                      "Size": 1771
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus",
+                      "Size": 1399
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 8848
+                },
+                {
+                  "Children": [
+                    {
+                      "Name": "StarterPlayer.PlayerModule.InputSetup",
+                      "Size": 15148
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 15148
+                }
+              ],
+              "Name": "StarterPlayer",
+              "Size": 23996
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "Workspace.bssp0891696455.Health",
+                      "Size": 2783
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 2783
+                }
+              ],
+              "Name": "Workspace",
+              "Size": 2783
+            }
+          ],
+          "Name": "ScriptMemory",
+          "Size": 2484431
+        }
+      }
+    },
+    "rawClientScene": {
+      "scriptMemory": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.TitleMenuController",
+                      "Size": 204114
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.RulebookUIController",
+                      "Size": 181209
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.CutsceneController",
+                      "Size": 150069
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.AtmosphereAudioController",
+                      "Size": 128764
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.EquipmentViewController",
+                      "Size": 86809
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.InteractableUIController",
+                      "Size": 72155
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.HideViewController",
+                      "Size": 44620
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.CameraAndMovementController",
+                      "Size": 42926
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.CctvSpectatorController",
+                      "Size": 40013
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.TodoPaperUIController",
+                      "Size": 37467
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.InputController",
+                      "Size": 35363
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.RbxCharacterSounds.AtomicBinding",
+                      "Size": 15189
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.HaunterApparitions",
+                      "Size": 6434
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 1045132
+                },
+                {
+                  "Children": [
+                    {
+                      "Name": "Players.bssp0891696455.PlayerGui.Freecam.FreecamScript",
+                      "Size": 220461
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.RbxCharacterSounds",
+                      "Size": 41762
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts._GameQAClient",
+                      "Size": 24941
+                    },
+                    {
+                      "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient",
+                      "Size": 2175
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 289339
+                }
+              ],
+              "Name": "Players",
+              "Size": 1334471
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "ReplicatedFirst.MoonMartLoadingScreen",
+                      "Size": 24047
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 24047
+                }
+              ],
+              "Name": "ReplicatedFirst",
+              "Size": 24047
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.ShiftHaunterRig",
+                      "Size": 413609
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.ShiftHaunter",
+                      "Size": 150308
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n.th",
+                      "Size": 100546
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n.en",
+                      "Size": 63379
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.UI.Theme",
+                      "Size": 48144
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.AudioConfig",
+                      "Size": 26036
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.EquipmentConfig",
+                      "Size": 24342
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Constants",
+                      "Size": 23388
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.RulesConfig",
+                      "Size": 18430
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Input.InputActions",
+                      "Size": 15976
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.UI.ViewportFit",
+                      "Size": 12712
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.UI.BloodStainDecor",
+                      "Size": 12636
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Network.Remotes",
+                      "Size": 10605
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Config.ShopAndCodexConfig",
+                      "Size": 9318
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.i18n",
+                      "Size": 5801
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Bootstrapper",
+                      "Size": 3693
+                    },
+                    {
+                      "Name": "ReplicatedStorage.Shared.Types",
+                      "Size": 720
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 939643
+                }
+              ],
+              "Name": "ReplicatedStorage",
+              "Size": 939643
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.ClickToMoveController",
+                      "Size": 81325
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule",
+                      "Size": 70845
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.BaseCamera",
+                      "Size": 49537
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.DynamicThumbstick",
+                      "Size": 47666
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule",
+                      "Size": 38274
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.ClickToMoveDisplay",
+                      "Size": 38043
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+                      "Size": 34873
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.Invisicam",
+                      "Size": 34293
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.ZoomController.Popper",
+                      "Size": 26794
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VRCamera",
+                      "Size": 23315
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VRBaseCamera",
+                      "Size": 23210
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.CameraUtils",
+                      "Size": 22288
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VRVehicleCamera",
+                      "Size": 21641
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.ClassicThumbstick",
+                      "Size": 18395
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.CameraInput",
+                      "Size": 17793
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.TouchJump",
+                      "Size": 16757
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.OrbitalCamera",
+                      "Size": 16372
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraCore",
+                      "Size": 13992
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VehicleCamera",
+                      "Size": 13226
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.TransparencyController",
+                      "Size": 13162
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.Poppercam",
+                      "Size": 12074
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.PlayerModuleInternal",
+                      "Size": 11679
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.MouseLockController",
+                      "Size": 11539
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.ClassicCamera",
+                      "Size": 10810
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.CharacterUtil",
+                      "Size": 10111
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.ZoomController",
+                      "Size": 9370
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.CameraWrapper",
+                      "Size": 7505
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.InputSampler",
+                      "Size": 6383
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.LegacyCamera",
+                      "Size": 5781
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.VehicleController",
+                      "Size": 5628
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.BaseOcclusion",
+                      "Size": 5270
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ControlModule.ActionController",
+                      "Size": 5239
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.ServerAuthority",
+                      "Size": 5007
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VehicleCamera.VehicleCameraConfig",
+                      "Size": 4258
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.ConnectionUtil",
+                      "Size": 4084
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.CameraToggleStateController",
+                      "Size": 3901
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.EventBus",
+                      "Size": 3237
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.CameraUI",
+                      "Size": 2597
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.EngineInterface",
+                      "Size": 2563
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils",
+                      "Size": 2316
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CameraModule.VRCameraTeleportDetector",
+                      "Size": 1922
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.FlagUtil",
+                      "Size": 1694
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.PlayerModuleEventBus",
+                      "Size": 1241
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule",
+                      "Size": 1182
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.Types.PlayerModuleInternalData",
+                      "Size": 1111
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.Types",
+                      "Size": 1029
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.CommonUtils.VRFirstPersonState",
+                      "Size": 965
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.Types.EngineInterfaceData",
+                      "Size": 742
+                    },
+                    {
+                      "Name": "StarterPlayer.PlayerModule.Types.ControlModuleData",
+                      "Size": 740
+                    }
+                  ],
+                  "Name": "ModuleScripts",
+                  "Size": 761779
+                },
+                {
+                  "Children": [
+                    {
+                      "Name": "StarterPlayer.PlayerModule.PlayerScriptsLoader",
+                      "Size": 1054
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 1054
+                }
+              ],
+              "Name": "StarterPlayer",
+              "Size": 762833
+            },
+            {
+              "Children": [
+                {
+                  "Children": [
+                    {
+                      "Name": "Workspace.bssp0891696455.Animate",
+                      "Size": 96622
+                    }
+                  ],
+                  "Name": "Scripts",
+                  "Size": 96622
+                }
+              ],
+              "Name": "Workspace",
+              "Size": 96622
+            }
+          ],
+          "Name": "ScriptMemory",
+          "Size": 3651544
+        }
+      },
+      "audioMemory": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "AssetId": "rbxassetid://10066921516",
+              "Name": "CoreGui.RobloxGui.ShutterSound",
+              "Size": 101868
+            },
+            {
+              "Children": [
+                {
+                  "AssetId": "rbxassetid://106319783012941",
+                  "Name": "SoundService.MoonMartAudio.SfxFootstepSprint",
+                  "Size": 25910
+                },
+                {
+                  "AssetId": "rbxassetid://135712042029119",
+                  "Name": "SoundService.MoonMartAudio.SfxFootstepWalk",
+                  "Size": 37442
+                },
+                {
+                  "AssetId": "rbxassetid://9038876468",
+                  "Name": "SoundService.MoonMartAudio.SfxPowerOutage",
+                  "Size": 120968
+                },
+                {
+                  "AssetId": "rbxassetid://9042321568",
+                  "Name": "SoundService.MoonMartAudio.SfxHorrorStinger",
+                  "Size": 926208
+                },
+                {
+                  "AssetId": "rbxassetid://9113579352",
+                  "Name": "SoundService.MoonMartAudio.SfxCrateSlide",
+                  "Size": 164302
+                },
+                {
+                  "AssetId": "rbxassetid://9113938822",
+                  "Name": "SoundService.MoonMartAudio.SfxMicrowaveBeep",
+                  "Size": 22168
+                },
+                {
+                  "AssetId": "rbxassetid://9114834461",
+                  "Name": "SoundService.MoonMartAudio.SfxAmbientCreak",
+                  "Size": 128768
+                },
+                {
+                  "AssetId": "rbxassetid://9118768776",
+                  "Name": "SoundService.MoonMartAudio.SfxMopScrub",
+                  "Size": 111542
+                },
+                {
+                  "AssetId": "rbxassetid://9118777141",
+                  "Name": "SoundService.MoonMartAudio.SfxPosBeep",
+                  "Size": 115584
+                },
+                {
+                  "AssetId": "rbxassetid://9118835414",
+                  "Name": "SoundService.MoonMartAudio.SfxPageFlip",
+                  "Size": 142676
+                },
+                {
+                  "AssetId": "rbxassetid://9119520432",
+                  "Name": "SoundService.MoonMartAudio.SfxSprayWater",
+                  "Size": 175104
+                },
+                {
+                  "AssetId": "rbxassetid://9120258581",
+                  "Name": "SoundService.MoonMartAudio.SfxTrashRustle",
+                  "Size": 225216
+                },
+                {
+                  "AssetId": "rbxassetid://9120918199",
+                  "Name": "SoundService.MoonMartAudio.SfxBackdoorKnock",
+                  "Size": 162300
+                },
+                {
+                  "AssetId": "rbxassetid://9125492106",
+                  "Name": "SoundService.MoonMartAudio.SfxDoorChime",
+                  "Size": 379842
+                },
+                {
+                  "AssetId": "rbxassetid://9125609918",
+                  "Name": "SoundService.MoonMartAudio.SfxDialogTick",
+                  "Size": 214000
+                },
+                {
+                  "AssetId": "rbxassetid://9125665936",
+                  "Name": "SoundService.MoonMartAudio.SfxDumpsterSlam",
+                  "Size": 118518
+                },
+                {
+                  "AssetId": "rbxassetid://9126147232",
+                  "Name": "SoundService.MoonMartAudio.SfxMetalGroan",
+                  "Size": 1133920
+                }
+              ],
+              "Name": "SoundService.MoonMartAudio",
+              "Size": 4204468
+            },
+            {
+              "Children": [
+                {
+                  "AssetId": "rbxasset://sounds/action_falling.ogg",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.FreeFalling",
+                  "Size": 1764000
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_footsteps_plastic.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Running",
+                  "Size": 218880
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_get_up.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.GettingUp",
+                  "Size": 50688
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_jump.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Jumping",
+                  "Size": 29952
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_jump_land.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Landing",
+                  "Size": 23040
+                },
+                {
+                  "AssetId": "rbxasset://sounds/action_swim.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Swimming",
+                  "Size": 430848
+                },
+                {
+                  "AssetId": "rbxasset://sounds/impact_water.mp3",
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Splash",
+                  "Size": 209664
+                }
+              ],
+              "Name": "Workspace.bssp0891696455.HumanoidRootPart",
+              "Size": 2727072
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "CoreGui.RobloxGui.Sounds.VolumeChangeSound",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.bssp0891696455.HumanoidRootPart.Died",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxasset://sounds/uuhhh.mp3",
+              "Name": "rbxasset://sounds/uuhhh.mp3",
+              "Size": 14654
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.ClientBgmLobbyLoop",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.MoonMartAudio.BgmLobby",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://132083969460951",
+              "Name": "rbxassetid://132083969460951",
+              "Size": 120968
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.MoonMartAudio.BgmShift",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.ClientBgmShiftLoop",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://138001651207846",
+              "Name": "rbxassetid://138001651207846",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.ClientHeartbeatLoop",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.MoonMartAudio.AmbHeartbeat",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://1839998022",
+              "Name": "rbxassetid://1839998022",
+              "Size": 120968
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.ClientGlassesStaticLoop",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.ClientCctvStaticLoop",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.MoonMartAudio.SfxCctvStatic",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://1844574598",
+              "Name": "rbxassetid://1844574598",
+              "Size": 120968
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.MoonMartAudio.AmbNightCrickets",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_NightCrickets_BackAlley.AmbNightCrickets",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_NightCrickets_FrontDoor.AmbNightCrickets",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9112764573",
+              "Name": "rbxassetid://9112764573",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.MoonMartAudio.AmbFluorescentHum",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_FluorescentHum_Counter.AmbFluorescentHum",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_FluorescentHum_Aisles.AmbFluorescentHum",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9112823813",
+              "Name": "rbxassetid://9112823813",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_FreezerDrone.AmbFreezerDrone",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.MoonMartAudio.AmbFreezerDrone",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9112889082",
+              "Name": "rbxassetid://9112889082",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_StockroomVoice.SfxStockroomVoice",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.MoonMartAudio.SfxStockroomVoice",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9113586681",
+              "Name": "rbxassetid://9113586681",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.MoonMartAudio.AmbHorrorTension",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "SoundService.ClientTensionLoop",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9114244977",
+              "Name": "rbxassetid://9114244977",
+              "Size": 128768
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "SoundService.MoonMartAudio.SfxMicrowaveHum",
+                  "ClassName": "Sound"
+                },
+                {
+                  "Name": "Workspace.MoonMartClientAudio.Emitter_MicrowaveHum.SfxMicrowaveHum",
+                  "ClassName": "Sound"
+                }
+              ],
+              "AssetId": "rbxassetid://9125767459",
+              "Name": "rbxassetid://9125767459",
+              "Size": 80768
+            }
+          ],
+          "Name": "AudioMemory",
+          "Size": 8264342
+        }
+      },
+      "trianglesByView": {
+        "StockroomCorridor": {
+          "ok": true,
+          "data": {
+            "Children": [
+              {
+                "Name": "Opaque",
+                "Sizes": {
+                  "Drawcalls": 27,
+                  "Triangles": 2286
+                }
+              },
+              {
+                "Name": "Transparent",
+                "Sizes": {
+                  "Drawcalls": 5,
+                  "Triangles": 20
+                }
+              },
+              {
+                "Name": "UI",
+                "Sizes": {
+                  "Drawcalls": 44,
+                  "Triangles": 30858
+                }
+              },
+              {
+                "Name": "Particles",
+                "Sizes": {
+                  "Drawcalls": 1,
+                  "Triangles": 498
+                }
+              },
+              {
+                "Name": "Shadows",
+                "Sizes": {
+                  "Drawcalls": 1253,
+                  "Triangles": 1845427
+                }
+              }
+            ],
+            "Name": "TriangleComposition",
+            "Sizes": {
+              "Drawcalls": 1330,
+              "Triangles": 1879089
+            }
+          }
+        },
+        "Exterior": {
+          "ok": true,
+          "data": {
+            "Children": [
+              {
+                "Name": "Opaque",
+                "Sizes": {
+                  "Drawcalls": 446,
+                  "Triangles": 1058385
+                }
+              },
+              {
+                "Name": "Transparent",
+                "Sizes": {
+                  "Drawcalls": 125,
+                  "Triangles": 1422
+                }
+              },
+              {
+                "Name": "UI",
+                "Sizes": {
+                  "Drawcalls": 89,
+                  "Triangles": 23252
+                }
+              },
+              {
+                "Name": "Particles",
+                "Sizes": {
+                  "Drawcalls": 1,
+                  "Triangles": 1422
+                }
+              },
+              {
+                "Name": "Shadows",
+                "Sizes": {
+                  "Drawcalls": 1470,
+                  "Triangles": 1806205
+                }
+              }
+            ],
+            "Name": "TriangleComposition",
+            "Sizes": {
+              "Drawcalls": 2131,
+              "Triangles": 2890686
+            }
+          }
+        },
+        "CounterMicrowave": {
+          "ok": true,
+          "data": {
+            "Children": [
+              {
+                "Name": "Opaque",
+                "Sizes": {
+                  "Drawcalls": 725,
+                  "Triangles": 660099
+                }
+              },
+              {
+                "Name": "Transparent",
+                "Sizes": {
+                  "Drawcalls": 169,
+                  "Triangles": 384
+                }
+              },
+              {
+                "Name": "UI",
+                "Sizes": {
+                  "Drawcalls": 102,
+                  "Triangles": 24992
+                }
+              },
+              {
+                "Name": "Particles",
+                "Sizes": {
+                  "Drawcalls": 1,
+                  "Triangles": 384
+                }
+              },
+              {
+                "Name": "Shadows",
+                "Sizes": {
+                  "Drawcalls": 1381,
+                  "Triangles": 1667142
+                }
+              }
+            ],
+            "Name": "TriangleComposition",
+            "Sizes": {
+              "Drawcalls": 2378,
+              "Triangles": 2353001
+            }
+          }
+        },
+        "SalesFloor": {
+          "ok": true,
+          "data": {
+            "Children": [
+              {
+                "Name": "Opaque",
+                "Sizes": {
+                  "Drawcalls": 355,
+                  "Triangles": 1018758
+                }
+              },
+              {
+                "Name": "Transparent",
+                "Sizes": {
+                  "Drawcalls": 34,
+                  "Triangles": 360
+                }
+              },
+              {
+                "Name": "UI",
+                "Sizes": {
+                  "Drawcalls": 62,
+                  "Triangles": 9402
+                }
+              },
+              {
+                "Name": "Particles",
+                "Sizes": {
+                  "Drawcalls": 1,
+                  "Triangles": 360
+                }
+              },
+              {
+                "Name": "Shadows",
+                "Sizes": {
+                  "Drawcalls": 1526,
+                  "Triangles": 1827939
+                }
+              }
+            ],
+            "Name": "TriangleComposition",
+            "Sizes": {
+              "Drawcalls": 1978,
+              "Triangles": 2856819
+            }
+          }
+        }
+      },
+      "unparentedInstances": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Children": [
+                {
+                  "Name": "Tween",
+                  "Size": 3
+                }
+              ],
+              "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.AtmosphereAudioController",
+              "Size": 3
+            },
+            {
+              "Children": [
+                {
+                  "Name": "NumberValue",
+                  "Size": 1
+                },
+                {
+                  "Name": "Tween",
+                  "Size": 1
+                }
+              ],
+              "Name": "Players.bssp0891696455.PlayerScripts.ShiftClient.Controllers.HideViewController",
+              "Size": 2
+            },
+            {
+              "Children": [
+                {
+                  "Name": "RemoteEvent",
+                  "Size": 1
+                }
+              ],
+              "Name": "Players.bssp0891696455.PlayerScripts._GameQAClient",
+              "Size": 1
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Frame",
+                  "Size": 8
+                },
+                {
+                  "Name": "ImageLabel",
+                  "Size": 1
+                },
+                {
+                  "Name": "ScreenGui",
+                  "Size": 1
+                }
+              ],
+              "Name": "ReplicatedFirst.MoonMartLoadingScreen",
+              "Size": 10
+            },
+            {
+              "Children": [
+                {
+                  "Name": "BindableEvent",
+                  "Size": 1
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.CameraModule.MouseLockController",
+              "Size": 1
+            },
+            {
+              "Children": [
+                {
+                  "Name": "BindableEvent",
+                  "Size": 1
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.CommonUtils.CharacterUtil",
+              "Size": 1
+            },
+            {
+              "Children": [
+                {
+                  "Name": "BindableEvent",
+                  "Size": 2
+                },
+                {
+                  "Name": "UserGameSettings",
+                  "Size": 1
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.ControlModule",
+              "Size": 3
+            },
+            {
+              "Children": [
+                {
+                  "Name": "BindableEvent",
+                  "Size": 1
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.ControlModule.AvatarAbilitiesInterface",
+              "Size": 1
+            },
+            {
+              "Children": [
+                {
+                  "Name": "Animation",
+                  "Size": 1
+                },
+                {
+                  "Name": "Part",
+                  "Size": 3
+                }
+              ],
+              "Name": "StarterPlayer.PlayerModule.ControlModule.ClickToMoveDisplay",
+              "Size": 4
+            },
+            {
+              "Children": [
+                {
+                  "Name": "AnimationTrack",
+                  "Size": 1
+                }
+              ],
+              "Name": "Workspace.bssp0891696455.Animate",
+              "Size": 1
+            }
+          ],
+          "Name": "UnparentedInstances",
+          "Size": 27
+        }
+      },
+      "animationMemory": {
+        "ok": true,
+        "data": {
+          "Children": [
+            {
+              "Owners": [
+                {
+                  "Name": "Workspace.bssp0891696455.Humanoid.Animator",
+                  "ClassName": "Animator"
+                }
+              ],
+              "AssetId": "http://www.roblox.com/asset/?id=14366558676",
+              "Name": "http://www.roblox.com/asset/?id=14366558676",
+              "Size": 838
+            },
+            {
+              "Owners": [
+                {
+                  "Name": "Workspace.bssp0891696455.Humanoid.Animator",
+                  "ClassName": "Animator"
+                }
+              ],
+              "AssetId": "http://www.roblox.com/asset/?id=507766388",
+              "Name": "http://www.roblox.com/asset/?id=507766388",
+              "Size": 138837
+            }
+          ],
+          "Name": "AnimationMemory",
+          "Size": 139675
+        }
+      }
+    }
+  }
+}

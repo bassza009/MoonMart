@@ -1,0 +1,55 @@
+# Roblox / Rojo / Wally / Studio
+Packages/
+ServerPackages/
+sourcemap.json
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+studio_backup/
+
+# Heavy binary & media directories (keep repo code-focused)
+model/
+assets/
+_vendor/
+
+# Local agent / MCP / tool config (machine-specific paths & restorable skills)
+.mcp.json
+.agents/
+.claude/
+.codex/
+.cursor/
+
+# Blender & 3D temp/backup artifacts
+*.blend1
+*.blend2
+*.fbm/
+*.npz
+*.bak
+
+# Python / Node / Test outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+npm-debug.log*
+playwright-report/
+test-results/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# OS / Editor / Stray temp artifacts
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+걄/

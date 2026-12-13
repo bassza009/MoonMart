@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon Mart UI Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Kalam:wght@400;700&family=Roboto+Mono:wght@400;500&family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Tokens: the same six colours and three faces will live in src/shared/UI/Theme.luau */
+  :root {
+    --soot: #0d0b0c;          /* night: HUD backing, keypad buttons */
+    --duty-paper: #e4dbc4;    /* the staff duty notebook */
+    --thermal: #efede6;       /* POS printer paper */
+    --ballpoint: #23263a;     /* clerk's blue-black pen */
+    --blood: #8a151e;         /* dried blood: strikes, stamps, danger */
+    --tube: #e6e0cf;          /* fluorescent tube light: text on dark */
+    --printed: "Special Elite", "Noto Sans Thai", serif;   /* store forms, buttons */
+    --hand: "Kalam", "Noto Sans Thai", cursive;             /* clerk handwriting */
+    --machine: "Roboto Mono", "Noto Sans Thai", monospace;  /* clock, CCTV, receipt */
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--soot); color: var(--tube);
+    font-family: var(--printed); line-height: 1.5;
+  }
+  main { max-width: 1000px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; font-weight: 400; margin: 0 0 6px; }
+  .lede { color: #b8b1a1; max-width: 68ch; margin: 0 0 28px; }
+  h2 { font-size: 1.25rem; font-weight: 400; margin: 44px 0 4px; }
+  .note { color: #b8b1a1; font-size: .95rem; max-width: 72ch; margin: 0 0 12px; }
+
+  /* Token sheet */
+  .tokens { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+  .swatch { border: 1px solid #3a3330; padding: 10px; font-size: .85rem; }
+  .swatch i { display: block; height: 46px; margin-bottom: 8px; border: 1px solid #3a3330; }
+  .faces { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin-top: 10px; }
+  .face { border: 1px solid #3a3330; padding: 12px; font-size: .9rem; color: #b8b1a1; }
+  .face b { display: block; font-weight: 400; color: var(--tube); font-size: 1.4rem; margin-bottom: 4px; }
+
+  /* A 16:9 "screen" with a dim store behind the UI */
+  .screen {
+    position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+    border: 1px solid #2c2624; container-type: inline-size;
+    background:
+      radial-gradient(ellipse at 50% 120%, rgba(0,0,0,.85), transparent 60%),
+      repeating-linear-gradient(90deg, transparent 0 11%, rgba(230,224,207,.05) 11% 11.6%),
+      linear-gradient(180deg, #2a2d2b 0%, #1a1c1b 38%, #121111 39%, #0f0d0d 100%);
+  }
+  .screen::after { /* fluorescent tube glow + vignette */
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background:
+      linear-gradient(180deg, rgba(214,232,220,.10) 0 1.2%, transparent 1.2% 100%),
+      radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.65) 100%);
+  }
+  /* Direct children are placed like Roblox GuiObjects; nested layers opt in explicitly. */
+  .screen > *, .clock > *, .cctv-osd > *, .dome .moon, .tape, .stamp { position: absolute; }
+  .u { font-size: 1.6cqw; } /* UI unit: scales with the frame like a UIScale would */
+
+  /* --- Moon dome clock (reference: model/time_interface.png) --- */
+  .clock { left: 50%; top: 2.5cqw; transform: translateX(-50%); width: 34cqw; height: 6.5cqw; }
+  .clock .rule { top: 3.6cqw; height: 1px; width: 12cqw; background: rgba(230,224,207,.55); }
+  .clock .rule.l { left: 0; } .clock .rule.r { right: 0; }
+  .clock .dome { left: 50%; transform: translateX(-50%); top: 0; width: 8cqw; height: 4cqw;
+    border-radius: 8cqw 8cqw 0 0; overflow: hidden; border: 1px solid rgba(230,224,207,.55); border-bottom: 0;
+    background: linear-gradient(180deg, #11131c, #1d2030); }
+  .clock .moon { width: 2.4cqw; height: 2.4cqw; border-radius: 50%; left: 4.6cqw; top: .9cqw;
+    background: radial-gradient(circle at 35% 35%, #f3eddc, #c9c2ad); box-shadow: 0 0 1.2cqw rgba(243,237,220,.45); }
+  .clock .time { left: 50%; transform: translateX(-50%); top: 4.3cqw; font: 500 1.7cqw var(--machine); letter-spacing: .05em; }
+
+  /* --- Status card: dim, translucent so the store shows through --- */
+  .status { left: 2cqw; top: 50%; transform: translateY(-50%); width: 19cqw; padding: 1.3cqw 1.4cqw;
+    background: rgba(13,11,12,.72); border-left: .25cqw solid var(--blood); font-size: 1.35cqw; }
+  .status .row { position: static; display: flex; justify-content: space-between; padding: .35cqw 0; color: #b8b1a1; }
+  .status .row b { font: 400 1.35cqw var(--machine); color: var(--tube); }
+  .holes { position: static; display: flex; gap: .7cqw; margin-bottom: .9cqw; align-items: center; }
+  .holes span { position: static; width: 1.5cqw; height: 1.5cqw; border-radius: 50%; border: 1px solid rgba(230,224,207,.6); }
+  .holes span.hit { background: var(--blood); border-color: var(--blood); box-shadow: 0 0 .6cqw rgba(138,21,30,.8); }
+  .holes em { position: static; font-style: normal; margin-left: .4cqw; color: #b8b1a1; }
+  .meter { position: static; display: block; height: .3cqw; background: rgba(230,224,207,.15); margin-top: .2cqw; }
+  .meter i { position: static; display: block; height: 100%; width: 35%; background: var(--tube); }
+
+  /* --- Duty note (sticky paper + masking tape) --- */
+  .todo { right: 2.2cqw; top: 9cqw; width: 20cqw; padding: 1.6cqw 1.4cqw 1.2cqw 2.4cqw; transform: rotate(1.2deg);
+    background: var(--duty-paper); color: var(--ballpoint); font-family: var(--hand); font-size: 1.45cqw; line-height: 1.55;
+    box-shadow: 0 .6cqw 1.4cqw rgba(0,0,0,.55);
+    background-image: linear-gradient(90deg, transparent 1.6cqw, rgba(138,21,30,.55) 1.6cqw 1.75cqw, transparent 1.75cqw),
+      repeating-linear-gradient(180deg, transparent 0 2.15cqw, rgba(35,38,58,.18) 2.15cqw 2.25cqw); }
+  .tape { width: 7cqw; height: 1.8cqw; left: 50%; top: -.9cqw; transform: translateX(-50%) rotate(-3deg);
+    background: rgba(214,202,160,.75); }
+  .todo h3 { position: static; margin: 0 0 .3cqw; font: 700 1.6cqw var(--hand); }
+  .todo p { position: static; margin: 0; }
+  .todo .done { text-decoration: line-through; text-decoration-color: var(--blood); opacity: .65; }
+  .todo .urgent { color: var(--blood); font-weight: 700; }
+
+  /* --- Equipment: two shelf price tags --- */
+  .hotbar { left: 50%; bottom: 2.4cqw; transform: translateX(-50%); display: flex; gap: 1.2cqw; }
+  .tag { position: static; width: 12cqw; padding: .7cqw 1cqw .8cqw; background: var(--thermal); color: var(--ballpoint);
+    border-top: .45cqw solid #c9a53c; font-size: 1.25cqw; clip-path: polygon(0 0, 100% 0, 100% 100%, 8% 100%, 0 82%); }
+  .tag.off { opacity: .55; }
+  .tag small { display: block; font: 400 1.05cqw var(--machine); color: #6a6658; }
+
+  /* --- Toast: a thermal slip that printed out under the clock --- */
+  .slip { left: 50%; top: 10.5cqw; transform: translateX(-50%); padding: .8cqw 1.6cqw .9cqw 2.2cqw; background: var(--thermal);
+    color: var(--ballpoint); font-size: 1.45cqw; box-shadow: 0 .5cqw 1.2cqw rgba(0,0,0,.6); white-space: nowrap;
+    border-left: .5cqw dotted var(--blood); }
+  .slip b { position: static; color: var(--blood); font-weight: 400; }
+
+  /* --- Customer dialogue (reference: model/talk_interface.png) --- */
+  .npc { left: 50%; top: 5cqw; transform: translateX(-50%); width: 20cqw; height: 22cqw;
+    background: radial-gradient(ellipse at 50% 30%, #4b4440 0 28%, transparent 29%), radial-gradient(ellipse at 50% 95%, #3a3431 0 45%, transparent 46%); opacity: .9; }
+  .talk-line { left: 3cqw; top: 33.5cqw; width: 56cqw; height: 2px; background: var(--tube); opacity: .8; }
+  .talk-name { left: 4cqw; top: 35cqw; font-size: 1.7cqw; }
+  .talk-body { left: 4cqw; top: 38.5cqw; width: 50cqw; font-size: 1.6cqw; color: #cfc8b6; line-height: 1.6; }
+  .choices { right: 3cqw; top: 33cqw; width: 33cqw; }
+  .choice { position: relative; display: block; margin-bottom: 1.2cqw; padding: 1cqw 2cqw 1cqw 4cqw; font-size: 1.55cqw;
+    background: var(--duty-paper); color: var(--ballpoint); clip-path: polygon(3cqw 0, 100% 0, 100% 100%, 0 100%); }
+  .choice.risk { background: var(--blood); color: var(--tube); }
+  .xbox { right: 3cqw; top: 28.6cqw; width: 3.4cqw; height: 3.4cqw; border: 2px solid var(--tube); display: grid; place-items: center; font: 1.8cqw var(--machine); }
+
+  /* --- CCTV monitor --- */
+  .cctv { inset: 0; filter: grayscale(.8) contrast(1.15) brightness(.9); }
+  .cctv-osd { inset: 0; font-family: var(--machine); color: var(--tube); text-shadow: 0 0 .4cqw rgba(230,224,207,.5);
+    background: repeating-linear-gradient(180deg, rgba(255,255,255,.035) 0 2px, transparent 2px 4px); }
+  .osd-cam { left: 3cqw; top: 2.5cqw; font-size: 1.8cqw; }
+  .osd-rec { right: 3cqw; top: 2.5cqw; font-size: 1.6cqw; }
+  .osd-rec i { position: static; display: inline-block; width: 1.1cqw; height: 1.1cqw; border-radius: 50%; background: #d23a3a; margin-right: .6cqw; vertical-align: middle; }
+  .osd-banner { left: 50%; top: 6.6cqw; transform: translateX(-50%); font: 1.45cqw var(--printed); background: rgba(13,11,12,.75); padding: .5cqw 1.4cqw; text-shadow: none; }
+  .osd-bar { left: 50%; bottom: 2.6cqw; transform: translateX(-50%); display: flex; gap: 1cqw; }
+  .key { position: static; font: 1.45cqw var(--printed); padding: .9cqw 1.6cqw; background: rgba(13,11,12,.82); color: var(--tube);
+    border: 1px solid rgba(230,224,207,.45); text-shadow: none; }
+  .key.ping { border-color: #c9a53c; color: #f1d98b; }
+  .key.leave { background: var(--blood); border-color: var(--blood); }
+
+  /* --- Rulebook: the duty notebook --- */
+  .book { left: 50%; top: 50%; transform: translate(-50%,-50%) rotate(-.8deg); width: 60cqw; height: 46cqw; padding: 3cqw 3.5cqw 2cqw 7cqw;
+    background: var(--duty-paper); color: var(--ballpoint); box-shadow: 0 1cqw 2.5cqw rgba(0,0,0,.7);
+    background-image: linear-gradient(90deg, transparent 5.2cqw, rgba(138,21,30,.6) 5.2cqw 5.4cqw, transparent 5.4cqw),
+      repeating-linear-gradient(180deg, transparent 0 3.05cqw, rgba(35,38,58,.18) 3.05cqw 3.15cqw); }
+  .book h3 { position: static; margin: 0 0 .8cqw; font: 400 2.4cqw var(--printed); }
+  .book ol { position: static; margin: 0; padding: 0; list-style: none; font-family: var(--hand); font-size: 1.75cqw; line-height: 1.75; }
+  .book li { position: static; }
+  .book li b { position: static; display: inline-block; width: 3.2cqw; color: var(--blood); font-weight: 700; }
+  .book .twist { position: static; color: var(--blood); font-size: 1.4cqw; margin-left: 3.2cqw; }
+  .book .close { right: 2.5cqw; top: 2.6cqw; font: 1.35cqw var(--printed); border-bottom: 1px solid var(--ballpoint); }
+
+  /* --- Death: incident report + VOID stamp --- */
+  .report { left: 50%; top: 50%; transform: translate(-50%,-50%) rotate(.6deg); width: 46cqw; padding: 3cqw 3.5cqw 2.6cqw;
+    background: var(--duty-paper); color: var(--ballpoint); box-shadow: 0 1cqw 2.5cqw rgba(0,0,0,.75); }
+  .report h3 { position: static; margin: 0 0 1.2cqw; font: 400 2.3cqw var(--printed); }
+  .report .field { position: static; display: block; font: 1.5cqw var(--printed); color: #5a5648; margin-top: .9cqw; }
+  .report .field span { position: static; font: 700 1.8cqw var(--hand); color: var(--ballpoint); margin-left: .6cqw; }
+  .report .team { position: static; display: block; margin-top: 1.4cqw; font: 1.4cqw var(--hand); color: #5a5648; }
+  .report .btns { position: static; display: flex; gap: 1.2cqw; margin-top: 2cqw; }
+  .btn { position: static; font: 1.5cqw var(--printed); padding: 1cqw 1.8cqw; border: 1.5px solid var(--ballpoint); background: transparent; color: var(--ballpoint); }
+  .btn.primary { background: var(--ballpoint); color: var(--duty-paper); }
+  .stamp { right: 3cqw; top: 2.4cqw; transform: rotate(-11deg); padding: .4cqw 1.6cqw; border: .45cqw double var(--blood);
+    color: var(--blood); font: 400 3.6cqw var(--printed); letter-spacing: .08em; opacity: .88; mix-blend-mode: multiply; }
+
+  /* --- End of shift: POS Z-report receipt --- */
+  .receipt { left: 50%; top: 2.5cqw; transform: translateX(-50%); width: 30cqw; padding: 2.2cqw 2.2cqw 3.6cqw;
+    background: var(--thermal); color: #3b3a44; font: 1.3cqw/1.55 var(--machine);
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.2cqw), 95% 100%, 90% calc(100% - 1.2cqw), 85% 100%, 80% calc(100% - 1.2cqw), 75% 100%, 70% calc(100% - 1.2cqw), 65% 100%, 60% calc(100% - 1.2cqw), 55% 100%, 50% calc(100% - 1.2cqw), 45% 100%, 40% calc(100% - 1.2cqw), 35% 100%, 30% calc(100% - 1.2cqw), 25% 100%, 20% calc(100% - 1.2cqw), 15% 100%, 10% calc(100% - 1.2cqw), 5% 100%, 0 calc(100% - 1.2cqw)); }
+  .receipt .c { text-align: center; }
+  .receipt .ln { display: flex; justify-content: space-between; }
+  .receipt hr { border: 0; border-top: 1px dashed #8a877c; margin: .8cqw 0; }
+  .receipt .total { font-size: 1.7cqw; font-weight: 500; color: #1f1e26; }
+  .receipt .grade { position: absolute; right: 1.2cqw; top: 1cqw; transform: rotate(9deg); width: 5.2cqw; height: 5.2cqw; border-radius: 50%;
+    border: .4cqw solid var(--blood); color: var(--blood); display: grid; place-items: center; font: 3.6cqw/1 var(--printed); mix-blend-mode: multiply; opacity: .8; }
+  .after { left: 50%; bottom: 2.2cqw; transform: translateX(-50%); display: flex; gap: 1.2cqw; }
+  .after .btn { border-color: var(--tube); color: var(--tube); }
+  .after .btn.primary { background: var(--tube); color: var(--soot); }
+
+  /* --- Phone: touch keypad (844x390 landscape) --- */
+  .phone { aspect-ratio: 844 / 390; max-width: 720px; }
+  .jump { right: 3cqw; bottom: 3cqw; width: 11cqw; height: 11cqw; border-radius: 50%; border: 1px dashed rgba(230,224,207,.3);
+    display: grid; place-items: center; font: 1.5cqw var(--printed); color: rgba(230,224,207,.45); }
+  .pad { right: 16cqw; bottom: 3cqw; display: grid; grid-template-columns: repeat(3, 7.2cqw); gap: 1.4cqw; }
+  .pad span { position: static; width: 7.2cqw; height: 7.2cqw; border-radius: 50%; background: rgba(13,11,12,.72);
+    border: 1px solid rgba(230,224,207,.5); display: grid; place-items: center; font: 1.9cqw var(--printed); color: var(--tube); }
+  .pad span.hot { border-color: #c9a53c; color: #f1d98b; }
+  .stick { left: 4cqw; bottom: 5cqw; width: 17cqw; height: 17cqw; border-radius: 50%; border: 1px dashed rgba(230,224,207,.35); }
+  .mute { right: 2.5cqw; top: 2.5cqw; width: 6cqw; height: 6cqw; border-radius: 50%; border: 1px solid rgba(230,224,207,.5);
+    display: grid; place-items: center; font: 1.7cqw var(--printed); background: rgba(13,11,12,.72); }
+
+  figcaption { color: #b8b1a1; font-size: .9rem; margin-top: 8px; max-width: 72ch; }
+  @media (prefers-reduced-motion: no-preference) {
+    .osd-rec i { animation: blink 1.6s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Moon Mart interface preview</h1>
+  <p class="lede">Every screen is something a night clerk would actually handle: the staff duty notebook, the POS printer's paper, shelf price tags and the CCTV monitor. Paper carries the identity, and the dark chrome stays translucent so the store is always visible behind it.</p>
+
+  <h2>Tokens</h2>
+  <p class="note">Six colours and three typefaces, shared by every controller through one <code>Theme</code> module. Thai text falls back to Roblox's Thai font in every face, so Thai-heavy text stays at 16 px or larger.</p>
+  <div class="tokens">
+    <div class="swatch"><i style="background:#0d0b0c"></i>Night soot<br>#0D0B0C</div>
+    <div class="swatch"><i style="background:#e4dbc4"></i>Duty paper<br>#E4DBC4</div>
+    <div class="swatch"><i style="background:#efede6"></i>Thermal paper<br>#EFEDE6</div>
+    <div class="swatch"><i style="background:#23263a"></i>Ballpoint<br>#23263A</div>
+    <div class="swatch"><i style="background:#8a151e"></i>Dried blood<br>#8A151E</div>
+    <div class="swatch"><i style="background:#e6e0cf"></i>Tube light<br>#E6E0CF</div>
+  </div>
+  <div class="faces">
+    <div class="face"><b style="font-family:var(--printed)">Special Elite</b>Printed store forms: headings, buttons, labels.</div>
+    <div class="face"><b style="font-family:var(--hand)">Kalam</b>The clerk's handwriting: rules, duty notes, report fields.</div>
+    <div class="face"><b style="font-family:var(--machine)">Roboto Mono</b>Machines only: the clock, the CCTV overlay, the receipt.</div>
+  </div>
+
+  <h2>1. On shift</h2>
+  <p class="note">Moon dome clock from your sketch. Strikes become three punched holes in the status card. The duty note is taped paper, equipment slots are shelf price tags, and alerts print out as thermal slips under the clock.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="clock"><i class="rule l"></i><div class="dome"><i class="moon"></i></div><i class="rule r"></i><span class="time">04:00</span></div>
+      <div class="slip"><b>เตือน 1/3:</b> ห้ามหันหน้าขณะอุ่นของ</div>
+      <div class="status">
+        <div class="holes"><span class="hit"></span><span></span><span></span><em>พลาด 1/3</em></div>
+        <div class="row">สะอาด <b>86%</b></div>
+        <div class="row">สต็อก <b>64%</b></div>
+        <div class="row">ห่างเคาน์เตอร์ <b>42/180 วิ</b></div>
+        <div class="row">แว่น [V] <b>4/12 วิ</b></div>
+        <span class="meter"><i></i></span>
+      </div>
+      <div class="todo"><i class="tape"></i>
+        <h3>To-Do กะดึก</h3>
+        <p class="done">☑ เปลี่ยนชุดที่ Locker</p>
+        <p>☐ คุมเคาน์เตอร์ (42/180วิ)</p>
+        <p>☐ สต็อกชั้นวาง (64%)</p>
+        <p class="urgent">☐ เช็ดคราบพื้น (2)</p>
+        <p>☐ งาน 03.00: ขยะ &amp; รับของ</p>
+      </div>
+      <div class="hotbar">
+        <div class="tag">ไฟฉาย<small>[1] เปิดอยู่</small></div>
+        <div class="tag off">ถุงขยะ<small>[2] 3/5</small></div>
+      </div>
+    </div>
+    <figcaption>Replaces the dark status box, the generic hotbar and the dark toast bar.</figcaption>
+  </figure>
+
+  <h2>2. Serving a customer</h2>
+  <p class="note">Your talk sketch, kept as drawn: face up top, the name and speech on the left under a pen line, and the answers as torn paper slips on the right. A risky answer is printed on red so it reads as a choice with consequences.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="npc"></div>
+      <div class="xbox">✕</div>
+      <div class="talk-line"></div>
+      <div class="talk-name">คุณป้า</div>
+      <div class="talk-body">"น้องจ๊ะ ช่วยอุ่นข้าวกล่องให้ป้าหน่อย ป้ารีบ..."<br>"เอ๊ะ น้องชื่ออะไรนะ ป้าจำได้ว่าเคยเห็น"</div>
+      <div class="choices">
+        <span class="choice">คิดเงิน</span>
+        <span class="choice">รับอุ่นอาหาร</span>
+        <span class="choice risk">ตอบชื่อตัวเอง</span>
+      </div>
+    </div>
+  </figure>
+
+  <h2>3. Watching the cameras</h2>
+  <p class="note">The CCTV bar becomes the monitor's own overlay. Dead players get a ping key and a way to leave the shift without ending it for everyone.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="cctv"></div>
+      <div class="cctv-osd">
+        <div class="osd-cam">CAM 03  ห้องสต็อก</div>
+        <div class="osd-rec"><i></i>REC 04:12:37</div>
+        <div class="osd-banner">คุณออกจากกะแล้ว ดูกล้องเพื่อเตือนเพื่อน</div>
+        <div class="osd-bar">
+          <span class="key">‹ กล้องก่อนหน้า</span>
+          <span class="key ping">เตือนทีม</span>
+          <span class="key">กล้องถัดไป ›</span>
+          <span class="key leave">ออกจากกะ</span>
+        </div>
+      </div>
+    </div>
+  </figure>
+
+  <h2>4. The rulebook</h2>
+  <p class="note">The rules are a real sequence, so they keep their numbers, handwritten in the margin's red. Nightmare twists are written underneath in the same red pen.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="book">
+        <span class="close">ปิด [R]</span>
+        <h3>กฎกะดึก Moon Mart</h3>
+        <ol>
+          <li><b>1</b>ห้ามออกจากเขตพื้นที่ร้าน</li>
+          <li><b>2</b>ร้านต้องสะอาดอยู่เสมอ</li>
+          <li><b>3</b>เก็บสิ่งแปลกปลอมใส่ถุง</li>
+          <li><b>4</b>ทิ้งขยะหลังร้าน 03.00</li>
+          <li class="twist">ทิ้งเสร็จห้ามหันกลับไปมอง 14 วินาที</li>
+          <li><b>10</b>สัญญาณไฟในร้าน</li>
+          <li><b>13</b>เสียงเรียกในห้อง Stock</li>
+        </ol>
+      </div>
+    </div>
+  </figure>
+
+  <h2>5. Struck out</h2>
+  <p class="note">The death card is a staff incident report, filled in by hand, with the store's VOID stamp across it. This stamp is the one loud moment in the whole UI.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="report">
+        <div class="stamp">VOID</div>
+        <h3>รายงานเหตุในกะ</h3>
+        <span class="field">สาเหตุ:<span>ห้ามหันหน้าขณะอุ่นของ</span></span>
+        <span class="field">เวลาที่รอด:<span>04:00</span></span>
+        <span class="team">ทีมยังรอด 2 คน</span>
+        <div class="btns"><span class="btn primary">ดูกล้องช่วยเพื่อน</span><span class="btn">ออกจากกะ</span></div>
+      </div>
+    </div>
+  </figure>
+
+  <h2>6. End of shift</h2>
+  <p class="note">Convenience stores print a Z-report when a shift closes, so the summary is that receipt. Duties are line items, Moon Coins are the total, and the grade is stamped on the side.</p>
+  <figure style="margin:0">
+    <div class="screen">
+      <div class="receipt">
+        <div class="c">MOON MART<br>สรุปผลจบกะ  Z-REPORT<br>00:00 – 06:00  Nightmare</div>
+        <hr>
+        <div class="ln"><span>บริการลูกค้า</span><span>9</span></div>
+        <div class="ln"><span>อาหารที่อุ่น</span><span>3</span></div>
+        <div class="ln"><span>เติมชั้นวาง</span><span>6</span></div>
+        <div class="ln"><span>เช็ดคราบ</span><span>4</span></div>
+        <div class="ln"><span>เก็บสิ่งแปลก</span><span>2</span></div>
+        <div class="ln"><span>จำนวนพลาด</span><span>1</span></div>
+        <hr>
+        <div class="ln"><span>ค่าจ้างฐาน</span><span>100</span></div>
+        <div class="ln"><span>โบนัสงาน</span><span>140</span></div>
+        <div class="ln"><span>ตัวคูณ</span><span>×1.6</span></div>
+        <hr>
+        <div class="ln total"><span>Moon Coins</span><span>472</span></div>
+        <div class="c" style="margin-top:.8cqw">ขอบคุณที่รอดมาได้</div>
+        <div class="grade">A</div>
+      </div>
+      <div class="after"><span class="btn primary">กะถัดไป</span><span class="btn">หน้าหลัก</span></div>
+    </div>
+  </figure>
+
+  <h2>7. Phone controls</h2>
+  <p class="note">Touch buttons become a round keypad clear of Roblox's jump button, and the mute toggle matches it. Ping glows brass, the same colour it uses on the CCTV overlay.</p>
+  <figure style="margin:0">
+    <div class="screen phone">
+      <div class="mute">เสียง</div>
+      <div class="stick"></div>
+      <div class="jump">Roblox jump</div>
+      <div class="pad">
+        <span>ใช้</span><span>แว่น</span><span>ไฟ</span>
+        <span>คู่มือ</span><span>วิ่ง</span><span class="hot">เตือน</span>
+      </div>
+    </div>
+    <figcaption>844 × 390 landscape, the size where the old summary buttons fell off the screen.</figcaption>
+  </figure>
+</main>
+</body>
+</html>
