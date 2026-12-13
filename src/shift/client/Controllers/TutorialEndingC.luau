@@ -97,8 +97,8 @@ local function waitFor(seconds: number)
 	end
 end
 
--- docs/25: step 7 is a plain rise followed by a neck snap, in 3 test versions (workspace attribute
--- DebugTutorialPeekVariant "A" / "B" / "C", set on the Play server; A when unset). Times are seconds from the start of the rise.
+-- docs/25: step 7 is a plain rise, a 1 s stare and one small neck snap (the user picked version A, with the snap cut to
+-- 25 degrees). Times are seconds from the start of the rise.
 local VOICE_SECONDS = 3.0 -- length of VoiceRuleIsRule as played; the cut to black comes this long (+ PEEK_END_GAP) after it starts
 local PEEK_END_GAP = 0.3
 local NECK_SHARE = 0.65 -- of a snap's rotation the Neck takes, the Head takes the rest
@@ -111,7 +111,6 @@ type PeekSpec = {
 	snaps: { Snap },
 	crackPitch: { number },
 	voiceAt: number,
-	lift: number, -- the face rises this much with the snaps, so a folded head stays above the counter
 }
 
 local function stutter(t: number): number
@@ -128,80 +127,20 @@ local function calmDim(t: number, from: number, to: number): number
 	return 1 - (1 - CALM_DIM) * down * (1 - up)
 end
 
-local PEEK_SPECS: { [string]: PeekSpec } = {
-	-- A: slow rise to the shoulders, a 1 s stare, then one crack and the head folds sideways
-	A = {
-		faceY = function(t: number): number
-			return PEEK_FACE_FROM_Y + (PEEK_FACE_TO_Y - PEEK_FACE_FROM_Y) * smooth(t / PEEK_SECONDS)
-		end,
-		light = function(t: number, calm: boolean): number
-			if calm then
-				return calmDim(t, 0, PEEK_SECONDS)
-			end
-			return if t < PEEK_SECONDS then stutter(t) else 1
-		end,
-		snaps = { { t = 3.6, dur = 0.07, roll = math.rad(100), pitch = 0, yaw = 0 } },
-		crackPitch = { 1.0 },
-		voiceAt = 4.1,
-		lift = 0.8,
-	},
-	-- B: it moves only in the dark, a step higher each time; lights steady, then the head snaps back
-	B = {
-		faceY = function(t: number, calm: boolean): number
-			if calm then
-				return PEEK_FACE_FROM_Y + (PEEK_FACE_TO_Y - PEEK_FACE_FROM_Y) * smooth((t - 0.3) / 2.7)
-			end
-			local stages = {
-				{ 0.3, 0.8, 3.3 },
-				{ 1.4, 1.9, 3.85 },
-				{ 2.5, 3.0, PEEK_FACE_TO_Y },
-			}
-			local y, prev = PEEK_FACE_FROM_Y, PEEK_FACE_FROM_Y
-			for _, st in ipairs(stages) do
-				y += (st[3] - prev) * smooth((t - st[1]) / (st[2] - st[1]))
-				prev = st[3]
-			end
-			return y
-		end,
-		light = function(t: number, calm: boolean): number
-			if calm then
-				return calmDim(t, 0.3, 3.0)
-			end
-			if t < 0.3 then
-				return if t < 0.18 then stutter(t) else 1
-			end
-			for _, w in ipairs({ { 0.3, 0.8 }, { 1.4, 1.9 }, { 2.5, 3.0 } }) do
-				if t >= w[1] and t < w[2] then
-					return 0
-				end
-			end
-			return 1
-		end,
-		snaps = { { t = 3.8, dur = 0.07, roll = 0, pitch = math.rad(-75), yaw = 0 } },
-		crackPitch = { 1.0 },
-		voiceAt = 4.3,
-		lift = 0.7,
-	},
-	-- C: fast rise to the chest, then three stepped cracks, the head twisting nearly upside down
-	C = {
-		faceY = function(t: number): number
-			return PEEK_FACE_FROM_Y + (PEEK_FACE_TO_Y - PEEK_FACE_FROM_Y) * smooth(t / 0.8)
-		end,
-		light = function(t: number, calm: boolean): number
-			if calm then
-				return calmDim(t, 0, 0.8)
-			end
-			return if t < 0.8 then stutter(t) else 1
-		end,
-		snaps = {
-			{ t = 1.3, dur = 0.06, roll = math.rad(50), pitch = 0, yaw = math.rad(15) },
-			{ t = 1.75, dur = 0.06, roll = math.rad(70), pitch = 0, yaw = math.rad(25) },
-			{ t = 2.2, dur = 0.06, roll = math.rad(55), pitch = math.rad(25), yaw = math.rad(20) },
-		},
-		crackPitch = { 0.9, 1.0, 1.12 },
-		voiceAt = 2.7,
-		lift = 0.8,
-	},
+-- slow rise to the shoulders, a 1 s stare, then one crack and the head tips sideways
+local PEEK_SPEC: PeekSpec = {
+	faceY = function(t: number): number
+		return PEEK_FACE_FROM_Y + (PEEK_FACE_TO_Y - PEEK_FACE_FROM_Y) * smooth(t / PEEK_SECONDS)
+	end,
+	light = function(t: number, calm: boolean): number
+		if calm then
+			return calmDim(t, 0, PEEK_SECONDS)
+		end
+		return if t < PEEK_SECONDS then stutter(t) else 1
+	end,
+	snaps = { { t = 3.6, dur = 0.07, roll = math.rad(25), pitch = 0, yaw = 0 } },
+	crackPitch = { 1.0 },
+	voiceAt = 4.1,
 }
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -731,12 +670,8 @@ function TutorialEndingC.Play(p: { [string]: any }, atmosphere: any, camMove: an
 		end
 		waitFor(1.8)
 
-		-- 7. (docs/25) It rises behind the counter plainly, its neck snaps, and the line follows. 3 test versions.
-		local variantName = workspace:GetAttribute("DebugTutorialPeekVariant")
-		if variantName ~= "B" and variantName ~= "C" then
-			variantName = "A"
-		end
-		local spec = PEEK_SPECS[variantName]
+		-- 7. (docs/25) It rises behind the counter plainly, its neck snaps a little, and the line follows.
+		local spec = PEEK_SPEC
 		Haunter.Pose(r, "IdleStanding", 0, haunterAt)
 		local restFace = Haunter.LandmarkPosition(r, "Face")
 		local faceLocal = if restFace then haunterAt:PointToObjectSpace(restFace) else Vector3.new(0, 8.5, -2.8)
@@ -744,11 +679,7 @@ function TutorialEndingC.Play(p: { [string]: any }, atmosphere: any, camMove: an
 		local peekFrom = os.clock()
 		hAnchor = function(now: number): CFrame
 			local pt = now - peekFrom
-			local snapped = 0
-			for _, sn in ipairs(spec.snaps) do
-				snapped += easeOut((pt - sn.t) / (sn.dur * 2)) / #spec.snaps
-			end
-			local face = Vector3.new(haunterAt.X + PEEK_X, spec.faceY(pt, calm) + spec.lift * snapped, faceZ)
+			local face = Vector3.new(haunterAt.X + PEEK_X, spec.faceY(pt, calm), faceZ)
 			return CFrame.new(face - haunterAt.Rotation * faceLocal) * haunterAt.Rotation
 		end
 		-- the neck snap: every snap eases its rotation in over a few frames; the Neck takes most, the Head the rest
